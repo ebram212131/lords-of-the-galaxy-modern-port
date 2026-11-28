@@ -205,6 +205,23 @@ class WebSocketServer:
                     gid = msg.get('game_id')
                     await self._send_state(gid, websocket)
 
+                elif mtype == 'send_score':
+                    score = msg.get('score', 0)
+                    difficulty = msg.get('difficulty', 1)
+                    pname = msg.get('player_name', player_name)
+                    result = self._add_score(pname, score, difficulty)
+                    await websocket.send(json.dumps({
+                        'type': 'score_submitted',
+                        'rank': result['rank'],
+                        'total_scores': result['total'],
+                        'score': score
+                    }))
+
+                elif mtype == 'get_scores':
+                    count = msg.get('count', 10)
+                    scores = self._get_scores(count)
+                    await websocket.send(json.dumps({'type': 'score_list', 'scores': scores}))
+
                 else:
                     await websocket.send(json.dumps({'type': 'error', 'text': f'Unknown: {mtype}'}))
 
@@ -345,6 +362,48 @@ class WebSocketServer:
             async with self.lock:
                 if game_id in self.player_games.get(player_name, []):
                     self.player_games[player_name].remove(game_id)
+
+    def _add_score(self, player_name, score, difficulty):
+        """Add a score to the server leaderboard."""
+        import time as _time
+        scores_file = os.path.join(os.path.dirname(os.path.dirname(
+            os.path.abspath(__file__))), 'server_scores.json')
+        scores = []
+        try:
+            if os.path.exists(scores_file):
+                with open(scores_file, 'r') as f:
+                    scores = json.load(f)
+        except Exception:
+            scores = []
+        scores.append({
+            'name': player_name,
+            'score': score,
+            'difficulty': difficulty,
+            'date': _time.strftime('%Y-%m-%d %H:%M:%S'),
+        })
+        scores.sort(key=lambda s: s['score'], reverse=True)
+        scores = scores[:100]
+        try:
+            with open(scores_file, 'w') as f:
+                json.dump(scores, f, indent=2)
+        except Exception:
+            pass
+        rank = next((i+1 for i, s in enumerate(scores)
+                     if s['name'] == player_name and s['score'] == score), 0)
+        return {'rank': rank, 'total': len(scores)}
+
+    def _get_scores(self, count=10):
+        """Get top scores from the server leaderboard."""
+        scores_file = os.path.join(os.path.dirname(os.path.dirname(
+            os.path.abspath(__file__))), 'server_scores.json')
+        try:
+            if os.path.exists(scores_file):
+                with open(scores_file, 'r') as f:
+                    scores = json.load(f)
+                return scores[:count]
+        except Exception:
+            pass
+        return []
 
 
 def main():

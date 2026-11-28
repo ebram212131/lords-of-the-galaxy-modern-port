@@ -249,3 +249,17 @@ class UnifiedNetworkClient:
 
     def enemy_attack_result(self, enemy_type, won):
         self.send_action('enemy_attack', enemy_type=enemy_type, won=won)
+
+    # ── Score API ──────────────────────────────────────────────────────
+    def send_score(self, score, difficulty=1):
+        """Submit a score to the server leaderboard."""
+        self._send({
+            'type': 'send_score',
+            'score': score,
+            'difficulty': difficulty,
+            'player_name': self.player_name,
+        })
+
+    def get_scores(self, count=10):
+        """Request the server leaderboard."""
+        self._send({'type': 'get_scores', 'count': count})

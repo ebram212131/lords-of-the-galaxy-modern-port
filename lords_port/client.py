@@ -94,7 +94,7 @@ class LordsClient:
         """Handle a key press."""
         state = self.game.model.state
 
-        # Global keys
+        # Global keys (work in all states)
         if key == pygame.K_F1:
             self.show_help = not self.show_help
             return
@@ -108,22 +108,43 @@ class LordsClient:
             self._show_free_planets()
             return
 
-        # Menu navigation
+        # If a menu is open, handle menu navigation (works in ALL states)
         if self.game.current_menu:
             if key in (pygame.K_UP, pygame.K_w):
                 self.game.menu_up()
             elif key in (pygame.K_DOWN, pygame.K_s):
                 self.game.menu_down()
-            elif key in (pygame.K_RETURN, pygame.K_SPACE):
+            elif key == pygame.K_RETURN:
                 msg = self.game.menu_select()
                 if msg:
                     self.message = msg
                     self.message_timer = 180
+                    if self.audio:
+                        self.audio.speak(msg)
+            elif key == pygame.K_SPACE:
+                # In main menu, space also selects; in gameplay menus, space = planet price check
+                if state == GameState.MENU:
+                    msg = self.game.menu_select()
+                    if msg:
+                        self.message = msg
+                        self.message_timer = 180
+                        if self.audio:
+                            self.audio.speak(msg)
+                else:
+                    # In gameplay, space = check planet price
+                    player = self.game.model.players.get(self.game.model.human_name)
+                    if player:
+                        planet = self.game.model.board.get_planet(player.position)
+                        msg = f"Planet {planet.planet_type} {planet.position}, price: {planet.purchase_price}"
+                        self.message = msg
+                        self.message_timer = 180
+                        if self.audio:
+                            self.audio.speak(msg)
             elif key == pygame.K_ESCAPE:
                 self.game.close_menu()
             return
 
-        # Gameplay keys
+        # No menu open - handle state-specific keys
         if state == GameState.GAMEPLAY:
             if key == pygame.K_p:
                 self.game.open_menu("planet")
@@ -138,25 +159,26 @@ class LordsClient:
             elif key == pygame.K_TAB:
                 self.message = self.game.get_current_planet_info()
                 self.message_timer = 180
-                self.audio.speak(self.message)
+                if self.audio:
+                    self.audio.speak(self.message)
             elif key == pygame.K_LSHIFT or key == pygame.K_RSHIFT:
                 player = self.game.model.players[self.game.model.human_name]
                 self.message = f"Your position: {player.position}"
                 self.message_timer = 180
-                self.audio.speak(self.message)
+                if self.audio:
+                    self.audio.speak(self.message)
             elif key == pygame.K_LCTRL or key == pygame.K_RCTRL:
-                # Check planet status
                 self.message = self.game.get_current_planet_info()
                 self.message_timer = 180
+                if self.audio:
+                    self.audio.speak(self.message)
 
         elif state == GameState.GAME_OVER:
             if key == pygame.K_RETURN:
                 self.game.menu_select()
 
         elif state == GameState.MENU:
-            if key == pygame.K_RETURN:
-                self.game.menu_select()
-            elif key == pygame.K_UP:
+            if key == pygame.K_UP:
                 self.game.menu_up()
             elif key == pygame.K_DOWN:
                 self.game.menu_down()

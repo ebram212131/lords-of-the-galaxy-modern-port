@@ -2,8 +2,11 @@
 Audio manager for the Lords of the Galaxy port.
 
 Plays decoded WAV files (originally .vgz format, decoded by subtracting
-0x7d from each byte). Falls back to TTS (text-to-speech) for spoken
-messages if audio files are missing.
+0x7d from each byte). Uses prismatoid (Prism) for text-to-speech fallback
+when audio files are missing.
+
+Prism is a platform-agnostic TTS library that automatically picks the best
+backend (screen reader if running, otherwise a speech engine).
 """
 
 import os
@@ -20,9 +23,13 @@ class AudioManager:
         self.volume = volume
         self.tts_fallback = tts_fallback
         self._cache = {}       # name -> pygame.Sound
-        self._tts_engine = None
+        self._prism_context = None
+        self._prism_backend = None
+        self._prism_lock = threading.Lock()
         self._initialized = False
         self._init_pygame_mixer()
+        if self.tts_fallback:
+            self._init_prism()
 
     def _init_pygame_mixer(self):
         """Initialize pygame mixer for audio playback."""
@@ -35,6 +42,20 @@ class AudioManager:
             print(f"[Audio] pygame.mixer init failed: {e}")
             self._initialized = False
 
+    def _init_prism(self):
+        """Initialize Prism TTS backend."""
+        try:
+            import prism
+            self._prism_context = prism.Context()
+            self._prism_backend = self._prism_context.create_best()
+            if self._prism_backend:
+                print(f"[Audio] Prism TTS backend: {self._prism_backend.name}")
+            else:
+                print("[Audio] No Prism TTS backend available")
+        except Exception as e:
+            print(f"[Audio] Prism init failed: {e}")
+            self._prism_backend = None
+
     def _get_sound(self, relative_path):
         """Load and cache a sound from the audio directory."""
         if relative_path in self._cache:
@@ -42,7 +63,27 @@ class AudioManager:
 
         # Build full path (convert backslash paths from original game)
         clean_path = relative_path.replace("\\", "/").replace(".vgz", ".wav")
+        # Handle case sensitivity - the original game uses mixed case
         full_path = os.path.join(self.audio_dir, clean_path)
+        if not os.path.exists(full_path):
+            # Try lowercase
+            full_path = os.path.join(self.audio_dir, clean_path.lower())
+        if not os.path.exists(full_path):
+            # Try with original case from directory listing
+            parts = clean_path.split("/")
+            cur = self.audio_dir
+            for part in parts:
+                found = None
+                if os.path.isdir(cur):
+                    for f in os.listdir(cur):
+                        if f.lower() == part.lower():
+                            found = os.path.join(cur, f)
+                            break
+                if found:
+                    cur = found
+                else:
+                    cur = os.path.join(cur, part)
+            full_path = cur
 
         if os.path.exists(full_path):
             try:
@@ -62,10 +103,14 @@ class AudioManager:
         if snd:
             ch = snd.play()
             if block and ch:
+                import pygame
                 while ch.get_busy():
-                    import pygame
                     pygame.time.delay(50)
             return ch
+        # If sound not found and TTS enabled, speak the filename
+        if self.tts_fallback:
+            name = os.path.splitext(os.path.basename(relative_path))[0]
+            self.speak(name.replace("_", " "))
         return None
 
     def play_sequence(self, paths):
@@ -74,27 +119,17 @@ class AudioManager:
             self.play(p, block=True)
 
     def speak(self, text):
-        """Speak text using TTS as fallback when audio file is missing."""
+        """Speak text using Prism TTS."""
         if not self.tts_fallback:
             return
-        if self._tts_engine is None:
-            self._init_tts()
-        if self._tts_engine:
-            try:
-                self._tts_engine.say(text)
-                self._tts_engine.runAndWait()
-            except Exception:
-                pass
-
-    def _init_tts(self):
-        """Initialize TTS engine."""
+        if not self._prism_backend:
+            return
         try:
-            import pyttsx3
-            self._tts_engine = pyttsx3.init()
-            self._tts_engine.setProperty('rate', 150)
-            self._tts_engine.setProperty('volume', self.volume)
-        except Exception:
-            self._tts_engine = None
+            with self._prism_lock:
+                # interrupt=True to stop previous speech
+                self._prism_backend.speak(text, interrupt=True)
+        except Exception as e:
+            print(f"[Audio] Prism speak failed: {e}")
 
     def set_volume(self, vol):
         """Set master volume (0.0 to 1.0)."""
@@ -104,8 +139,6 @@ class AudioManager:
             pygame.mixer.music.set_volume(self.volume)
         for snd in self._cache.values():
             snd.set_volume(self.volume)
-        if self._tts_engine:
-            self._tts_engine.setProperty('volume', self.volume)
 
     def stop_all(self):
         """Stop all currently playing sounds."""
@@ -152,5 +185,5 @@ class AudioManager:
         """Announce a score by playing digit sounds + 'points'."""
         # Play each digit
         for digit in str(score):
-            self.play_score_sound(digit, block=True)
+            self.play_score_sound(digit)
         self.play("score/say_points.wav", block=True)

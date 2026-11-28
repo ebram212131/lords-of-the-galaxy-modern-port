@@ -123,3 +123,17 @@ class LegacyClient:
     def leave_game(self):
         self._send({'type': 'leave_game', 'game_id': self.game_id})
         self.game_id = ""
+
+    # ── Score API ──────────────────────────────────────────────────────
+    def send_score(self, score, difficulty=1):
+        """Submit a score to the server leaderboard."""
+        self._send({
+            'type': 'send_score',
+            'score': score,
+            'difficulty': difficulty,
+            'player_name': self.player_name,
+        })
+
+    def get_scores(self, count=10):
+        """Request the server leaderboard."""
+        self._send({'type': 'get_scores', 'count': count})

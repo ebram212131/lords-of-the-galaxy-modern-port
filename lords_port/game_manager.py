@@ -38,17 +38,21 @@ class GameManager:
 
     # ── State Transitions ──────────────────────────────────────────────
     def start_game(self):
-        """Start a new game."""
+        """Start a new game - transition to gameplay mode."""
         self.model = GameModel(
             player_name=self.model.human_name,
             difficulty=self.difficulty,
             num_ai_players=5
         )
         self.model.state = GameState.GAMEPLAY
-        self.show_main_menu()
+        self.current_menu = None
+        self.menu_stack.clear()
+        if self.audio:
+            self.audio.play("game/made_it.vgz")
 
     def show_main_menu(self):
-        """Show the main menu."""
+        """Show the main menu (return to menu state)."""
+        self.model.state = GameState.MENU
         self.current_menu = MenuBuilder.build_main_menu()
         self.menu_stack.clear()
         if self.audio:
@@ -156,7 +160,8 @@ class GameManager:
             self._start_training()
             return "Starting training..."
         elif action == "send_score":
-            return "Score sending disabled in port (registration removed)."
+            return self._send_score()
+
         elif action == "test_speakers":
             self._test_speakers()
             return "Testing speakers..."
@@ -407,3 +412,22 @@ class GameManager:
         planet = self.model.board.get_planet(position)
         owner = planet.owner if planet.owner else "free"
         return f"Position {planet.position}: {planet.planet_type}, owner: {owner}"
+
+    # ── Score Submission ────────────────────────────────────────────────
+    def _send_score(self):
+        """Send the player's score to the connected server (legacy or websocket)."""
+        player = self.model.players.get(self.model.human_name)
+        if not player:
+            return "No player found."
+        # Calculate score
+        from save_load import ScoreSystem
+        ss = ScoreSystem()
+        score = ss.calculate_score(player)
+        # Save locally
+        ss.add_score(player.name, score, self.difficulty)
+        # Send to server if connected
+        if hasattr(self, 'network') and self.network and self.network.connected:
+            self.network.send_score(score, self.difficulty)
+            return f"Score {score} submitted to server!"
+        else:
+            return f"Score {score} saved locally. Connect to a server to submit online."

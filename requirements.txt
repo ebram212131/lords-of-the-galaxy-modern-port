@@ -6,14 +6,15 @@ wxPython>=4.2.0
 # Audio
 # (pygame.mixer handles WAV playback natively)
 
+# TTS (text-to-speech) fallback - uses prismatoid (Prism)
+# Platform-agnostic: picks screen reader if running, else speech engine
+prismatoid>=0.14.0
+
 # WebSocket server (for modern multiplayer)
 websockets>=12.0
 
 # WebSocket client (for unified network client)
 websocket-client>=1.6.0
-
-# Optional: TTS fallback for systems without audio files
-pyttsx3>=2.90
 
 # Test dependencies
 pytest>=7.0.0

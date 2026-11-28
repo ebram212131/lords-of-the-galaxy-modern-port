@@ -283,8 +283,68 @@ class LegacyServer:
             gid = msg.get('game_id')
             self._broadcast_state(gid, target=client)
 
+        elif mtype == 'send_score':
+            score = msg.get('score', 0)
+            difficulty = msg.get('difficulty', 1)
+            player_name = msg.get('player_name', client.player_name)
+            result = self._add_score(player_name, score, difficulty)
+            client.send({
+                'type': 'score_submitted',
+                'rank': result['rank'],
+                'total_scores': result['total'],
+                'score': score
+            })
+
+        elif mtype == 'get_scores':
+            count = msg.get('count', 10)
+            scores = self._get_scores(count)
+            client.send({'type': 'score_list', 'scores': scores})
+
         else:
             client.send({'type': 'error', 'text': f'Unknown type: {mtype}'})
+
+    def _add_score(self, player_name, score, difficulty):
+        """Add a score to the server leaderboard."""
+        import time as _time
+        scores_file = os.path.join(os.path.dirname(os.path.dirname(
+            os.path.abspath(__file__))), 'server_scores.json')
+        scores = []
+        try:
+            if os.path.exists(scores_file):
+                with open(scores_file, 'r') as f:
+                    scores = json.load(f)
+        except Exception:
+            scores = []
+        scores.append({
+            'name': player_name,
+            'score': score,
+            'difficulty': difficulty,
+            'date': _time.strftime('%Y-%m-%d %H:%M:%S'),
+        })
+        scores.sort(key=lambda s: s['score'], reverse=True)
+        scores = scores[:100]
+        try:
+            with open(scores_file, 'w') as f:
+                json.dump(scores, f, indent=2)
+        except Exception:
+            pass
+        # Find rank
+        rank = next((i+1 for i, s in enumerate(scores)
+                     if s['name'] == player_name and s['score'] == score), 0)
+        return {'rank': rank, 'total': len(scores)}
+
+    def _get_scores(self, count=10):
+        """Get top scores from the server leaderboard."""
+        scores_file = os.path.join(os.path.dirname(os.path.dirname(
+            os.path.abspath(__file__))), 'server_scores.json')
+        try:
+            if os.path.exists(scores_file):
+                with open(scores_file, 'r') as f:
+                    scores = json.load(f)
+                return scores[:count]
+        except Exception:
+            pass
+        return []
 
     def _handle_action(self, client: LegacyClient, msg: dict):
         """Handle a game action."""

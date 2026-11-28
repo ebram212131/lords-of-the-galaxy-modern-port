@@ -269,6 +269,68 @@ def test_all_exes_decompiled():
     print("  PASS decompilation files")
 
 
+def test_send_score_legacy():
+    """Test send_score endpoint on legacy server."""
+    print("Testing send_score (legacy)...")
+    base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    spec = importlib.util.spec_from_file_location("legacy_server",
+        os.path.join(base, 'server', 'legacy_server.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+
+    port = 15559
+    server = mod.LegacyServer(host='127.0.0.1', port=port)
+    t = threading.Thread(target=server.start, daemon=True)
+    t.start()
+    time.sleep(1)
+
+    lc = LegacyClient(server_address=f'127.0.0.1:{port}')
+    assert lc.connect("ScoreTest")
+    time.sleep(0.5)
+
+    # Send a score
+    received = []
+    lc.register_handler('score_submitted', lambda m: received.append(m))
+    lc.send_score(score=5000, difficulty=2)
+    time.sleep(0.5)
+    assert len(received) > 0, "No score_submitted response"
+    assert received[0]['score'] == 5000
+    assert received[0]['rank'] >= 1
+
+    # Get scores
+    scores_received = []
+    lc.register_handler('score_list', lambda m: scores_received.append(m))
+    lc.get_scores(count=10)
+    time.sleep(0.5)
+    assert len(scores_received) > 0, "No score_list response"
+    assert len(scores_received[0]['scores']) >= 1
+
+    lc.disconnect()
+    server.running = False
+    try: server.socket.close()
+    except: pass
+    print("  PASS send_score (legacy)")
+
+
+def test_prismatoid_tts():
+    """Test that prismatoid is used instead of pyttsx3."""
+    print("Testing prismatoid TTS...")
+    # Check audio.py uses prism, not pyttsx3
+    base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    audio_path = os.path.join(base, 'lords_port', 'audio.py')
+    with open(audio_path) as f:
+        content = f.read()
+    assert 'import prism' in content or 'prism' in content, "audio.py should use prism"
+    assert 'pyttsx3' not in content, "audio.py should NOT use pyttsx3"
+    # Check requirements.txt
+    req_path = os.path.join(base, 'requirements.txt')
+    with open(req_path) as f:
+        req_content = f.read()
+    assert 'prismatoid' in req_content, "requirements.txt should have prismatoid"
+    assert 'pyttsx3' not in req_content, "requirements.txt should NOT have pyttsx3"
+    print("  PASS prismatoid TTS")
+
+
 def run_all():
     print("=" * 60)
     print("Lords of the Galaxy - Test Suite")
@@ -281,6 +343,7 @@ def run_all():
         test_save_load, test_score_system, test_config_compat,
         test_legacy_server, test_unified_client_legacy,
         test_php_registration, test_vgz_decoder, test_all_exes_decompiled,
+        test_send_score_legacy, test_prismatoid_tts,
     ]
 
     passed = 0
