@@ -1,0 +1,7 @@
+{
+    "server_address": "127.0.0.1:5555",
+    "player_name": "Player",
+    "volume": 0.7,
+    "difficulty": 2,
+    "tts_fallback": true
+}

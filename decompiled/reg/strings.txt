@@ -1,0 +1,958 @@
+0x437654	Application can't work with this operating system
+0x437688	Application can't work with %s operating system
+0x4376b8	Unknown exception
+0x4376cc	Error!
+0x4376d4	root\cimv2
+0x4376ec	SerialNumber
+0x437710	DeviceID
+0x437728	Select * from Win32_IDEController
+0x43776c	ReleaseDate
+0x437784	Select * from Win32_BIOS
+0x4377b8	Select * from Win32_OperatingSystem
+0x437800	InstallDate
+0x437818	Invalid product key
+0x437830	Can't read data from server
+0x43784c	Url not opened
+0x43785c	Internet not opened
+0x437870	http://vipgameszone.com/lords/register2.php?product_id=%s&user_id=%s&login=%s&np=1
+0x4378c4	24551711
+0x4378d8	Dear User!
+ Login %s already exists in database.
+ Please use another login.
+0x437924	lgkeang
+0x437934	lgkeji
+0x437944	Software
+0x437950	lgeang
+0x437958	lgeji
+0x437960	Software\EANG
+0x437970	Software\EJI
+0x437980	Microsoft Win32s
+0x437994	Microsoft Windows Millennium Edition
+0x4379c0	Microsoft Windows 98
+0x4379d8	 OSR2
+0x4379e0	Microsoft Windows 95
+0x4379f8	 Server 4.0
+0x437a04	 Server 4.0, Enterprise Edition
+0x437a24	 Server
+0x437a2c	 Advanced Server
+0x437a40	 Datacenter Server
+0x437a54	 Standard Edition
+0x437a68	 Web Edition
+0x437a78	 Enterprise Edition
+0x437a8c	 Datacenter Edition
+0x437aa0	 Professional
+0x437ab0	 Home Edition
+0x437ac0	 Workstation 4.0
+0x437ad4	Microsoft Windows NT
+0x437aec	Microsoft Windows 2000
+0x437b04	Microsoft Windows XP
+0x437b1c	Microsoft Windows Server 2003 Family
+0x438040	Your copy wasn't registered.
+Please try again.
+0x438070	Your copy was registered successfully
+0x438098	Dear user!
+0x438144	config.dat
+0x438150	Can't find configuration file
+0x438170	Your copy is already registered
+0x4382bf	YCInvalidArgException
+0x4382d8	CNotSupportedException
+0x4382f0	CMemoryException
+0x438304	CException
+0x4383d4	COleException
+0x43841c	DISPLAY
+0x43843c	DeactivateActCtx
+0x438450	ActivateActCtx
+0x438460	ReleaseActCtx
+0x438470	CreateActCtxW
+0x438480	KERNEL32
+0x4384b4	comctl32.dll
+0x4384cc	comdlg32.dll
+0x4384e4	CWinApp
+0x4384ec	Settings
+0x4384f8	PreviewPages
+0x438590	CreateActCtxA
+0x4385a0	Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+0x4385dc	NoRun
+0x4385e4	NoDrives
+0x4385f0	RestrictRun
+0x4385fc	NoNetConnectDisconnect
+0x438614	NoRecentDocsHistory
+0x438628	NoClose
+0x438630	Software\Microsoft\Windows\CurrentVersion\Policies\Network
+0x43866c	NoEntireNetwork
+0x43867c	Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32
+0x4386b8	NoPlacesBar
+0x4386c4	NoBackButton
+0x4386d4	NoFileMru
+0x4387a0	ntdll.dll
+0x4387b0	Control Panel\Desktop\ResourceLocale
+0x4387d8	GetSystemDefaultUILanguage
+0x4387f4	GetUserDefaultUILanguage
+0x438810	kernel32.dll
+0x438828	CCmdTarget
+0x43892c	CWinThread
+0x4389dc	Software\
+0x4389e8	CDialog
+0x438c40	MS Shell Dlg
+0x438c50	CEdit
+0x438ce4	AfxWnd80s
+0x438cf0	AfxControlBar80s
+0x438d04	AfxMDIFrame80s
+0x438d14	AfxFrameOrView80s
+0x438d28	AfxOleControl80s
+0x438d3c	AfxOldWndProc423
+0x438d74	EnumDisplayDevicesA
+0x438d88	GetMonitorInfoA
+0x438d98	EnumDisplayMonitors
+0x438dac	MonitorFromPoint
+0x438dc0	MonitorFromRect
+0x438dd0	MonitorFromWindow
+0x438de4	GetSystemMetrics
+0x438df8	USER32
+0x438e00	accParent
+0x438e14	accChildCount
+0x438e30	accChild
+0x438e44	accName
+0x438e54	accValue
+0x438e68	accDescription
+0x438e88	accRole
+0x438e98	accState
+0x438eac	accHelp
+0x438ebc	accHelpTopic
+0x438ed8	accKeyboardShortcut
+0x438f00	accFocus
+0x438f14	accSelection
+0x438f30	accDefaultAction
+0x438f54	accSelect
+0x438f68	accLocation
+0x438f80	accNavigate
+0x438f98	accHitTest
+0x438fb0	accDoDefaultAction
+0x4391dc	InitCommonControls
+0x4391f0	InitCommonControlsEx
+0x439208	HtmlHelpA
+0x439214	hhctrl.ocx
+0x439324	#32768
+0x439330	%s (%s:%d)
+0x43933c	%s (%s:%d)
+%s
+0x43934c	Exception thrown in destructor
+0x43936c	f:\rtm\vctools\vc7libs\ship\atlmfc\include\afxwin2.inl
+0x439680	commctrl_DragListMsg
+0x439698	CMenu
+0x4396fc	CFont
+0x439704	CGdiObject
+0x439710	CPaintDC
+0x43971c	CWindowDC
+0x439728	CClientDC
+0x439738	CUserException
+0x439748	CResourceException
+0x439a8c	CFile
+0x439b2c	f:\rtm\vctools\vc7libs\ship\atlmfc\src\mfc\filecore.cpp
+0x439b64	CObject
+0x439b6c	Delete
+0x439b74	NoRemove
+0x439b80	ForceRemove
+0x439c1c	CArchiveException
+0x439c68	CMapPtrToPtr
+0x439ca4	CPtrList
+0x439cdc	software
+0x439cf0	System
+0x439de4	MFCM80ReleaseManagedReferences
+0x43a2e6	$@CMemFile
+0x43a37c	CFileException
+0x43a3c0	NotifyWinEvent
+0x43a3d0	user32.dll
+0x43a3dc	CByteArray
+0x43a434	MSWHEEL_ROLLMSG
+0x43a444	COleDispatchException
+0x43a634	RichEdit Text and Objects
+0x43a650	Rich Text Format
+0x43a664	FileNameW
+0x43a670	FileName
+0x43a67c	Link Source Descriptor
+0x43a694	Object Descriptor
+0x43a6a8	Link Source
+0x43a6b4	Embed Source
+0x43a6c4	Embedded Object
+0x43a6d4	ObjectLink
+0x43a6e0	OwnerLink
+0x43a6ec	Native
+0x43a6f4	CObArray
+0x43a848	CPtrArray
+0x43a888	%2\CLSID
+0x43a894	%2\Insertable
+0x43a8a4	%2\protocol\StdFileEditing\verb\0
+0x43a8cc	%2\protocol\StdFileEditing\server
+0x43a8f4	CLSID\%1
+0x43a900	CLSID\%1\ProgID
+0x43a914	CLSID\%1\InprocHandler32
+0x43a92d	ole32.dll
+0x43a938	CLSID\%1\LocalServer32
+0x43a954	CLSID\%1\Verb\0
+0x43a970	CLSID\%1\Verb\1
+0x43a98c	CLSID\%1\Insertable
+0x43a9a4	CLSID\%1\AuxUserType\2
+0x43a9c0	CLSID\%1\AuxUserType\3
+0x43a9dc	CLSID\%1\DefaultIcon
+0x43a9f8	CLSID\%1\MiscStatus
+0x43aa10	CLSID\%1\InProcServer32
+0x43aa2c	CLSID\%1\DocObject
+0x43aa44	%2\DocObject
+0x43aa54	CLSID\%1\Printable
+0x43aa68	CLSID\%1\DefaultExtension
+0x43ac18	COleBusyDialog
+0x43ac28	COleDialog
+0x43adf0	bad allocation
+0x43ae08	SetThreadStackGuarantee
+0x43ae40	CorExitProcess
+0x43ae50	mscoree.dll
+0x43aeec	EncodePointer
+0x43aefc	KERNEL32.DLL
+0x43af0c	DecodePointer
+0x43af1c	FlsFree
+0x43af24	FlsSetValue
+0x43af30	FlsGetValue
+0x43af3c	FlsAlloc
+0x43af5c	bad exception
+0x43af74	(null)
+0x43af84	(null)
+0x43afec	runtime error 
+0x43b000	TLOSS error
+
+0x43b010	SING error
+
+0x43b020	DOMAIN error
+
+0x43b030	R6034
+An application has made an attempt to load the C runtime library incorrectly.
+Please contact the application's support team for more information.
+
+0x43b0d0	R6033
+- Attempt to use MSIL code from this assembly during native code initialization
+This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
+
+0x43b1c8	R6032
+- not enough space for locale information
+
+0x43b200	R6031
+- Attempt to initialize the CRT more than once.
+This indicates a bug in your application.
+
+0x43b264	R6030
+- CRT not initialized
+
+0x43b284	R6028
+- unable to initialize heap
+
+0x43b2ac	R6027
+- not enough space for lowio initialization
+
+0x43b2e4	R6026
+- not enough space for stdio initialization
+
+0x43b31c	R6025
+- pure virtual function call
+
+0x43b344	R6024
+- not enough space for _onexit/atexit table
+
+0x43b37c	R6019
+- unable to open console device
+
+0x43b3a8	R6018
+- unexpected heap error
+
+0x43b3cc	R6017
+- unexpected multithread lock error
+
+0x43b3fc	R6016
+- not enough space for thread data
+
+0x43b428	
+This application has requested the Runtime to terminate it in an unusual way.
+Please contact the application's support team for more information.
+
+0x43b4c0	R6009
+- not enough space for environment
+
+0x43b4ec	R6008
+- not enough space for arguments
+
+0x43b518	R6002
+- floating point not loaded
+
+0x43b540	Microsoft Visual C++ Runtime Library
+0x43b570	<program name unknown>
+0x43b588	Runtime Error!
+
+Program: 
+0x43b5a4	InitializeCriticalSectionAndSpinCount
+0x43b62c	e+000
+0x43b646	GAIsProcessorFeaturePresent
+0x43b664	SunMonTueWedThuFriSat
+0x43b67c	JanFebMarAprMayJunJulAugSepOctNovDec
+0x43beb0	HH:mm:ss
+0x43bebc	dddd, MMMM dd, yyyy
+0x43bed0	MM/dd/yy
+0x43bee4	December
+0x43bef0	November
+0x43befc	October
+0x43bf04	September
+0x43bf10	August
+0x43bf28	April
+0x43bf30	March
+0x43bf38	February
+0x43bf44	January
+0x43bf7c	Saturday
+0x43bf88	Friday
+0x43bf90	Thursday
+0x43bf9c	Wednesday
+0x43bfa8	Tuesday
+0x43bfb0	Monday
+0x43bfb8	Sunday
+0x43bfe8	 Complete Object Locator'
+0x43c004	 Class Hierarchy Descriptor'
+0x43c024	 Base Class Array'
+0x43c038	 Base Class Descriptor at (
+0x43c054	 Type Descriptor'
+0x43c068	`local static thread guard'
+0x43c084	`managed vector copy constructor iterator'
+0x43c0b0	`vector vbase copy constructor iterator'
+0x43c0dc	`vector copy constructor iterator'
+0x43c100	`dynamic atexit destructor for '
+0x43c124	`dynamic initializer for '
+0x43c140	`eh vector vbase copy constructor iterator'
+0x43c16c	`eh vector copy constructor iterator'
+0x43c194	`managed vector destructor iterator'
+0x43c1bc	`managed vector constructor iterator'
+0x43c1e4	`placement delete[] closure'
+0x43c204	`placement delete closure'
+0x43c220	`omni callsig'
+0x43c230	 delete[]
+0x43c23c	 new[]
+0x43c244	`local vftable constructor closure'
+0x43c268	`local vftable'
+0x43c278	`RTTI
+0x43c284	`udt returning'
+0x43c294	`copy constructor closure'
+0x43c2b0	`eh vector vbase constructor iterator'
+0x43c2d8	`eh vector destructor iterator'
+0x43c2f8	`eh vector constructor iterator'
+0x43c31c	`virtual displacement map'
+0x43c338	`vector vbase constructor iterator'
+0x43c35c	`vector destructor iterator'
+0x43c37c	`vector constructor iterator'
+0x43c39c	`scalar deleting destructor'
+0x43c3bc	`default constructor closure'
+0x43c3dc	`vector deleting destructor'
+0x43c3fc	`vbase destructor'
+0x43c410	`string'
+0x43c41c	`local static guard'
+0x43c434	`typeof'
+0x43c440	`vcall'
+0x43c448	`vbtable'
+0x43c454	`vftable'
+0x43c4d8	operator
+0x43c4fc	 delete
+0x43c50c	__unaligned
+0x43c518	__restrict
+0x43c524	__ptr64
+0x43c52c	__clrcall
+0x43c538	__fastcall
+0x43c544	__thiscall
+0x43c550	__stdcall
+0x43c55c	__pascal
+0x43c568	__cdecl
+0x43c570	__based(
+0x43c700	GetProcessWindowStation
+0x43c718	GetUserObjectInformationA
+0x43c734	GetLastActivePopup
+0x43c748	GetActiveWindow
+0x43c758	MessageBoxA
+0x43c764	USER32.DLL
+0x43c770	1#QNAN
+0x43c778	1#INF
+0x43c780	1#IND
+0x43c788	1#SNAN
+0x43c790	CONOUT$
+0x43d000	OLEACC.dll
+0x442f7e	InternetReadFile
+0x442f92	InternetCloseHandle
+0x442fa8	InternetOpenUrlA
+0x442fbc	InternetOpenA
+0x442fca	WININET.dll
+0x442fd8	SizeofResource
+0x442fea	LockResource
+0x442ffa	LoadResource
+0x44300a	FindResourceA
+0x44301a	WideCharToMultiByte
+0x443030	InterlockedDecrement
+0x443048	InterlockedExchange
+0x44305e	MultiByteToWideChar
+0x443074	GetLastError
+0x443084	GetVersion
+0x443092	CompareStringA
+0x4430a4	CompareStringW
+0x4430b6	lstrlenA
+0x4430c2	GetVersionExA
+0x4430d2	GetModuleFileNameA
+0x4430e8	SetLastError
+0x4430f8	MulDiv
+0x443102	LocalFree
+0x44310e	FormatMessageA
+0x443120	GlobalUnlock
+0x443130	GlobalLock
+0x44313e	GlobalAlloc
+0x44314c	GlobalFree
+0x44315a	GetProcAddress
+0x44316c	GetModuleHandleA
+0x443180	GetModuleFileNameW
+0x443196	FreeLibrary
+0x4431a4	GlobalDeleteAtom
+0x4431b8	lstrcmpA
+0x4431c4	LoadLibraryA
+0x4431d4	GetLocaleInfoA
+0x4431e6	EnumResourceLanguagesA
+0x443200	ConvertDefaultLocale
+0x443218	GetCurrentThreadId
+0x44322e	GetCurrentThread
+0x443242	CloseHandle
+0x443250	GlobalAddAtomA
+0x443262	GetCurrentProcessId
+0x443278	FreeResource
+0x443288	lstrcmpW
+0x443294	GlobalFindAtomA
+0x4432a6	GlobalGetAtomNameA
+0x4432bc	ReadFile
+0x4432c8	WriteFile
+0x4432d4	SetFilePointer
+0x4432e6	FlushFileBuffers
+0x4432fa	LockFile
+0x443306	UnlockFile
+0x443314	SetEndOfFile
+0x443324	GetFileSize
+0x443332	GetThreadLocale
+0x443344	DuplicateHandle
+0x443356	GetCurrentProcess
+0x44336a	FindClose
+0x443376	FindFirstFileA
+0x443388	GetVolumeInformationA
+0x4433a0	GetFullPathNameA
+0x4433b4	CreateFileA
+0x4433c2	LocalAlloc
+0x4433d0	LeaveCriticalSection
+0x4433e8	TlsGetValue
+0x4433f6	EnterCriticalSection
+0x44340e	GlobalReAlloc
+0x44341e	GlobalHandle
+0x44342e	InitializeCriticalSection
+0x44344a	TlsAlloc
+0x443456	TlsSetValue
+0x443464	LocalReAlloc
+0x443474	DeleteCriticalSection
+0x44348c	TlsFree
+0x443496	InterlockedIncrement
+0x4434ae	FileTimeToSystemTime
+0x4434c6	WritePrivateProfileStringA
+0x4434e4	GlobalFlags
+0x4434f2	GetCPInfo
+0x4434fe	GetOEMCP
+0x44350a	SetErrorMode
+0x44351a	FileTimeToLocalFileTime
+0x443534	GetFileAttributesA
+0x44354a	GetFileTime
+0x443558	GetTickCount
+0x443568	RtlUnwind
+0x443574	HeapFree
+0x443580	HeapAlloc
+0x44358c	HeapReAlloc
+0x44359a	VirtualProtect
+0x4435ac	VirtualAlloc
+0x4435bc	GetSystemInfo
+0x4435cc	VirtualQuery
+0x4435dc	GetCommandLineA
+0x4435ee	GetProcessHeap
+0x443600	GetStartupInfoA
+0x443612	RaiseException
+0x443624	ExitProcess
+0x443632	HeapSize
+0x44363e	TerminateProcess
+0x443652	UnhandledExceptionFilter
+0x44366e	SetUnhandledExceptionFilter
+0x44368c	IsDebuggerPresent
+0x4436a0	GetACP
+0x4436aa	GetStringTypeA
+0x4436bc	GetStringTypeW
+0x4436ce	HeapDestroy
+0x4436dc	HeapCreate
+0x4436ea	VirtualFree
+0x4436f8	GetStdHandle
+0x443708	Sleep
+0x443710	FreeEnvironmentStringsA
+0x44372a	GetEnvironmentStrings
+0x443742	FreeEnvironmentStringsW
+0x44375c	GetEnvironmentStringsW
+0x443776	SetHandleCount
+0x443788	GetFileType
+0x443796	QueryPerformanceCounter
+0x4437b0	GetSystemTimeAsFileTime
+0x4437ca	GetTimeZoneInformation
+0x4437e4	LCMapStringA
+0x4437f4	LCMapStringW
+0x443804	GetConsoleCP
+0x443814	GetConsoleMode
+0x443826	SetStdHandle
+0x443836	WriteConsoleA
+0x443846	GetConsoleOutputCP
+0x44385c	WriteConsoleW
+0x44386c	SetEnvironmentVariableA
+0x443884	KERNEL32.dll
+0x443894	MessageBoxA
+0x4438a2	CharUpperA
+0x4438b0	DrawIcon
+0x4438bc	AppendMenuA
+0x4438ca	SendMessageA
+0x4438da	PostMessageA
+0x4438ea	GetSystemMenu
+0x4438fa	IsIconic
+0x443906	GetClientRect
+0x443916	EnableWindow
+0x443926	LoadIconA
+0x443932	GetSystemMetrics
+0x443946	GetSubMenu
+0x443954	GetMenuItemCount
+0x443968	GetMenuItemID
+0x443978	GetMenuState
+0x443988	UnhookWindowsHookEx
+0x44399e	PostQuitMessage
+0x4439b0	CheckMenuItem
+0x4439c0	EnableMenuItem
+0x4439d2	ModifyMenuA
+0x4439e0	GetParent
+0x4439ec	GetFocus
+0x4439f8	LoadBitmapA
+0x443a06	GetMenuCheckMarkDimensions
+0x443a24	SetMenuItemBitmaps
+0x443a3a	ValidateRect
+0x443a4a	GetCursorPos
+0x443a5a	PeekMessageA
+0x443a6a	GetKeyState
+0x443a78	IsWindowVisible
+0x443a8a	GetActiveWindow
+0x443a9c	DispatchMessageA
+0x443ab0	TranslateMessage
+0x443ac4	GetMessageA
+0x443ad2	CallNextHookEx
+0x443ae4	SetWindowsHookExA
+0x443af8	SetCursor
+0x443b04	IsWindowEnabled
+0x443b16	GetLastActivePopup
+0x443b2c	GetWindowLongA
+0x443b3e	GetWindowThreadProcessId
+0x443b5a	EndDialog
+0x443b66	GetNextDlgTabItem
+0x443b7a	GetDlgItem
+0x443b88	IsWindow
+0x443b94	DestroyWindow
+0x443ba4	CreateDialogIndirectParamA
+0x443bc2	SetActiveWindow
+0x443bd4	GetDesktopWindow
+0x443be8	SetWindowPos
+0x443bf8	MapDialogRect
+0x443c08	SetWindowContextHelpId
+0x443c22	GetWindow
+0x443c2e	GetWindowRect
+0x443c3e	GetWindowPlacement
+0x443c54	SystemParametersInfoA
+0x443c6c	IntersectRect
+0x443c7c	OffsetRect
+0x443c8a	SetWindowLongA
+0x443c9c	CallWindowProcA
+0x443cae	DefWindowProcA
+0x443cc0	GetDlgCtrlID
+0x443cd0	PtInRect
+0x443cdc	CopyRect
+0x443ce8	EqualRect
+0x443cf4	AdjustWindowRectEx
+0x443d0a	GetSysColor
+0x443d18	RegisterClassA
+0x443d2a	GetClassInfoA
+0x443d3a	GetClassInfoExA
+0x443d4c	CreateWindowExA
+0x443d5e	GetMenu
+0x443d68	UpdateWindow
+0x443d78	SetForegroundWindow
+0x443d8e	MapWindowPoints
+0x443da0	GetMessagePos
+0x443db0	GetMessageTime
+0x443dc2	GetTopWindow
+0x443dd2	GetForegroundWindow
+0x443de8	GetWindowTextA
+0x443dfa	GetWindowTextLengthA
+0x443e12	SetFocus
+0x443e1e	RemovePropA
+0x443e2c	GetPropA
+0x443e38	SetPropA
+0x443e44	GetClassNameA
+0x443e54	GetClassLongA
+0x443e64	GetCapture
+0x443e72	IsChild
+0x443e7c	WinHelpA
+0x443e88	SendDlgItemMessageA
+0x443e9e	RegisterWindowMessageA
+0x443eb8	IsDialogMessageA
+0x443ecc	SetWindowTextA
+0x443ede	MoveWindow
+0x443eec	ShowWindow
+0x443efa	DestroyMenu
+0x443f08	TabbedTextOutA
+0x443f1a	DrawTextA
+0x443f26	DrawTextExA
+0x443f34	GrayStringA
+0x443f42	ClientToScreen
+0x443f54	GetDC
+0x443f5c	ReleaseDC
+0x443f68	GetWindowDC
+0x443f76	BeginPaint
+0x443f84	EndPaint
+0x443f90	GetSysColorBrush
+0x443fa4	LoadCursorA
+0x443fb2	UnregisterClassA
+0x443fc6	SetCapture
+0x443fd4	ReleaseCapture
+0x443fe6	CharNextA
+0x443ff2	CopyAcceleratorTableA
+0x44400a	IsRectEmpty
+0x444018	SetRect
+0x444022	InvalidateRect
+0x444034	InvalidateRgn
+0x444044	GetNextDlgGroupItem
+0x44405a	MessageBeep
+0x444068	RegisterClipboardFormatA
+0x444084	PostThreadMessageA
+0x444098	USER32.dll
+0x4440a6	GetDeviceCaps
+0x4440b6	CreateBitmap
+0x4440c6	GetClipBox
+0x4440d4	SetTextColor
+0x4440e4	SetBkColor
+0x4440f2	GetObjectA
+0x444100	ExtTextOutA
+0x44410e	SaveDC
+0x444118	RestoreDC
+0x444124	SetMapMode
+0x444132	DeleteObject
+0x444142	GetViewportExtEx
+0x444156	GetWindowExtEx
+0x444168	PtVisible
+0x444174	RectVisible
+0x444182	TextOutA
+0x44418e	Escape
+0x444198	SelectObject
+0x4441a8	SetViewportOrgEx
+0x4441bc	OffsetViewportOrgEx
+0x4441d2	SetViewportExtEx
+0x4441e6	ScaleViewportExtEx
+0x4441fc	SetWindowExtEx
+0x44420e	ScaleWindowExtEx
+0x444222	ExtSelectClipRgn
+0x444236	DeleteDC
+0x444242	GetStockObject
+0x444254	GetBkColor
+0x444262	GetTextColor
+0x444272	CreateRectRgnIndirect
+0x44428a	GetRgnBox
+0x444296	GetMapMode
+0x4442a2	GDI32.dll
+0x4442ae	GetFileTitleA
+0x4442bc	comdlg32.dll
+0x4442cc	ClosePrinter
+0x4442dc	DocumentPropertiesA
+0x4442f2	OpenPrinterA
+0x444300	WINSPOOL.DRV
+0x444310	RegCloseKey
+0x44431e	RegQueryValueExA
+0x444332	RegOpenKeyExA
+0x444342	RegSetValueExA
+0x444354	RegCreateKeyExA
+0x444366	RegOpenKeyA
+0x444374	RegDeleteKeyA
+0x444384	RegEnumKeyA
+0x444392	RegQueryValueA
+0x4443a2	ADVAPI32.dll
+0x4443b2	PathFindExtensionA
+0x4443c8	PathFindFileNameA
+0x4443dc	PathStripToRootA
+0x4443f0	PathIsUNCA
+0x4443fc	SHLWAPI.dll
+0x444408	oledlg.dll
+0x444416	CoSetProxyBlanket
+0x44442a	CoCreateInstance
+0x44443e	CoInitializeSecurity
+0x444456	CoInitialize
+0x444466	CoUninitialize
+0x444478	CoTaskMemFree
+0x444488	CoTaskMemAlloc
+0x44449a	CLSIDFromProgID
+0x4444ac	CLSIDFromString
+0x4444be	CoGetClassObject
+0x4444d2	StgOpenStorageOnILockBytes
+0x4444f0	StgCreateDocfileOnILockBytes
+0x444510	CreateILockBytesOnHGlobal
+0x44452c	OleUninitialize
+0x44453e	CoFreeUnusedLibraries
+0x444556	OleInitialize
+0x444566	CoRevokeClassObject
+0x44457c	OleIsCurrentClipboard
+0x444594	OleFlushClipboard
+0x4445a8	CoRegisterMessageFilter
+0x4445c0	ole32.dll
+0x4445ca	OLEAUT32.dll
+0x445030	.PAD
+0x445040	.?AV?$CStringT@DV?$StrTraitMFC@DV?$ChTraitsCRT@D@ATL@@@@@ATL@@
+0x445088	.?AVCXhourRegApp@@
+0x4450a4	.?AVCWinApp@@
+0x4450bc	.?AVCWinThread@@
+0x4450d8	.?AVCCmdTarget@@
+0x4450f4	.?AVCObject@@
+0x44510c	.?AVCAboutDlg@@
+0x445124	.?AVCDialog@@
+0x44513c	.?AVCWnd@@
+0x445150	.?AVCEdit@@
+0x445164	.?AVCXhourRegDlg@@
+0x445184	.PAVCMemoryException@@
+0x4451a4	.PAVCSimpleException@@
+0x4451c4	.PAVCException@@
+0x4451e0	.PAVCObject@@
+0x4451f8	.PAX
+0x445208	.PAVCNotSupportedException@@
+0x445230	.PAVCInvalidArgException@@
+0x445254	.?AVCMemoryException@@
+0x445274	.?AVCSimpleException@@
+0x445294	.?AVCException@@
+0x4452b0	.?AVCNotSupportedException@@
+0x4452d8	.?AVCInvalidArgException@@
+0x4454c8	.?AVCOleException@@
+0x4454e4	.PAVCOleException@@
+0x445500	.?AVCAfxStringMgr@@
+0x44551c	.?AUIAtlStringMgr@ATL@@
+0x44553c	.?AV_AFX_THREAD_STATE@@
+0x44555c	.?AVCNoTrackObject@@
+0x44557c	.?AVAFX_MODULE_THREAD_STATE@@
+0x4455a4	.?AVAFX_MODULE_STATE@@
+0x4455c4	.?AVCDllIsolationWrapperBase@@
+0x4455ec	.?AVCComCtlWrapper@@
+0x44560c	.?AVCCommDlgWrapper@@
+0x44562c	.?AV_AFX_BASE_MODULE_STATE@@
+0x4456ec	.?AVCCmdUI@@
+0x445704	.?AVIControlSiteFactory@@
+0x445728	.?AV?$CList@PAVIControlSiteFactory@@PAV1@@@
+0x44575c	.?AVCOleControlSiteFactory@@
+0x445784	.?AVCControlSiteFactoryMgr@@
+0x4457ac	.?AVCOccManager@@
+0x445864	.?AVXAccessible@CWnd@@
+0x445884	.?AVXAccessibleServer@CWnd@@
+0x4458ac	.?AVCTestCmdUI@@
+0x4458c8	.?AV_AFX_HTMLHELP_STATE@@
+0x4458ec	.PAVCUserException@@
+0x445910	.?AV?$IAccessibleProxyImpl@VCAccessibleProxy@ATL@@@ATL@@
+0x445954	.?AUIAccessible@@
+0x445970	.?AUIDispatch@@
+0x445988	.?AUIUnknown@@
+0x4459a0	.?AUIAccessibleProxy@@
+0x4459c0	.?AV?$CMFCComObject@VCAccessibleProxy@ATL@@@@
+0x4459f8	.?AVCAccessibleProxy@ATL@@
+0x445a20	.?AV?$CComObjectRootEx@VCComSingleThreadModel@ATL@@@ATL@@
+0x445a64	.?AVCComObjectRootBase@ATL@@
+0x445a8c	.?AUIOleWindow@@
+0x445aa8	.?AVCGdiObject@@
+0x445ac4	.?AVCFont@@
+0x445ad8	.?AVCMenu@@
+0x445aec	.PAVCResourceException@@
+0x445b10	.?AVCResourceException@@
+0x445b34	.?AVCUserException@@
+0x445b54	.?AVCDC@@
+0x445b68	.?AVCClientDC@@
+0x445b80	.?AVCWindowDC@@
+0x445b98	.?AVCPaintDC@@
+0x445bb0	.?AVCFile@@
+0x445bc4	.?AVCFileException@@
+0x445be4	.?AUCThreadData@@
+0x445c00	.PAVCArchiveException@@
+0x445c20	.?AVCFixedStringMgr@ATL@@
+0x445c48	.?AV?$CFixedStringT@V?$CStringT@_WV?$StrTraitMFC@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@$0BAA@@ATL@@
+0x445cb0	.?AV?$CStringT@_WV?$StrTraitMFC@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@
+0x445cfc	.?AV?$CSimpleStringT@_W$0A@@ATL@@
+0x445d28	.?AVCArchiveException@@
+0x445d48	.?AVCMapPtrToPtr@@
+0x445d64	.?AVCPtrList@@
+0x445d7c	.?AVCHandleMap@@
+0x445da0	.?AVCEnumUnknown@@
+0x445dbc	.?AVCEnumArray@@
+0x445dd8	.?AV?$_CTypedPtrList@VCPtrList@@PAUCOleControlSiteOrWnd@@@@
+0x445e20	.?AV?$CTypedPtrList@VCPtrList@@PAUCOleControlSiteOrWnd@@@@
+0x445e64	.?AVCOleControlContainer@@
+0x445e88	.?AVXOleContainer@COleControlContainer@@
+0x445ebc	.?AUIOleContainer@@
+0x445ed8	.?AUIParseDisplayName@@
+0x445ef8	.?AVXOleIPFrame@COleControlContainer@@
+0x445f28	.?AUIOleInPlaceFrame@@
+0x445f48	.?AUIOleInPlaceUIWindow@@
+0x445f6c	.?AVCDataSourceControl@@
+0x445f90	.?AVCRgn@@
+0x445fa4	.?AUINotifyDBEvents@@
+0x445fc4	.?AVXOleClientSite@COleControlSite@@
+0x445ff4	.?AUIOleClientSite@@
+0x446014	.?AVXOleControlSite@COleControlSite@@
+0x446044	.?AUIOleControlSite@@
+0x446064	.?AVXAmbientProps@COleControlSite@@
+0x446090	.?AVXPropertyNotifySink@COleControlSite@@
+0x4460c4	.?AUIPropertyNotifySink@@
+0x4460e8	.?AVXEventSink@COleControlSite@@
+0x446114	.?AVXBoundObjectSite@COleControlSite@@
+0x446144	.?AUIBoundObjectSite@@
+0x446164	.?AVXNotifyDBEvents@COleControlSite@@
+0x446194	.?AVXRowsetNotify@COleControlSite@@
+0x4461c0	.?AUIRowsetNotify@@
+0x4461dc	.?AVXOleIPSite@COleControlSite@@
+0x446208	.?AUIOleInPlaceSiteWindowless@@
+0x446230	.?AUIOleInPlaceSiteEx@@
+0x446250	.?AUIOleInPlaceSite@@
+0x446270	.?AVCOleControlSite@@
+0x446290	.?AVCMemFile@@
+0x4462a8	.PAVCFileException@@
+0x4462e4	.?AVCByteArray@@
+0x446300	.?AVCArchiveStream@@
+0x446320	.?AUIStream@@
+0x446338	.?AUISequentialStream@@
+0x446358	.?AVCObArray@@
+0x446380	.?AVCCommonDialog@@
+0x44639c	.?AV?$CArray@VCVariantBoolPair@@ABV1@@@
+0x4463cc	.?AVCOleDispatchException@@
+0x4463f0	.PAVCOleDispatchException@@
+0x446414	.?AVXEnumVOID@CEnumArray@@
+0x446438	.?AUIEnumVOID@@
+0x446478	.?AVCOleMessageFilter@@
+0x446498	.?AVXMessageFilter@COleMessageFilter@@
+0x4464c8	.?AUIMessageFilter@@
+0x4464e8	.?AVCPtrArray@@
+0x4464f8	Apartment
+0x44651c	.?AV_AFX_OLE_STATE@@
+0x44653c	.?AVCOleBusyDialog@@
+0x44655c	.?AVCOleDialog@@
+0x446584	.?AVtype_info@@
+0x44688e	abcdefghijklmnopqrstuvwxyz
+0x4468ae	ABCDEFGHIJKLMNOPQRSTUVWXYZ
+0x446a99	abcdefghijklmnopqrstuvwxyz
+0x446ab9	ABCDEFGHIJKLMNOPQRSTUVWXYZ
+0x446d60	.?AVbad_exception@std@@
+0x446d80	.?AVexception@std@@
+0x447980	.?AV_com_error@@
+0x44e812	&About Lords of the galaxy Registration...
+0x44e87c	Open
+0x44e886	Save As
+0x44e896	All Files (*.*)
+0x44e8b6	Untitled
+0x44e8cc	an unnamed file
+0x44e902	&Hide
+0x44e92c	No error message is available.
+0x44e96a	An unsupported operation was attempted.
+0x44e9ba	A required resource was unavailable.
+0x44ea04	Out of memory.
+0x44ea22	An unknown error has occurred.
+0x44ea60	An invalid argument was encountered.
+0x44eac0	Invalid filename.
+0x44eae4	Failed to open document.
+0x44eb16	Failed to save document.
+0x44eb48	Save changes to %1?
+0x44eb70	Failed to create empty document.
+0x44ebb2	The file is too large to open.
+0x44ebf0	Could not start print job.
+0x44ec26	Failed to launch help.
+0x44ec54	Internal application error.
+0x44ec8c	Command failed.
+0x44ecac	Insufficient memory to perform operation.
+0x44ed00	System registry entries have been removed and the INI file (if any) was deleted.
+0x44eda2	Not all of the system registry entries (or INI file) were removed.
+0x44ee28	This program requires the file %s, which was not found on this system.
+0x44eeb6	This program is linked to the missing export %s in the file %s. This machine may have an incompatible version of %s.
+0x44efa4	Please enter an integer.
+0x44efd6	Please enter a number.
+0x44f004	Please enter an integer between %1 and %2.
+0x44f05a	Please enter a number between %1 and %2.
+0x44f0ac	Please enter no more than %1 characters.
+0x44f0fe	Please select a button.
+0x44f12e	Please enter an integer between 0 and 255.
+0x44f184	Please enter a positive integer.
+0x44f1c6	Please enter a date and/or time.
+0x44f208	Please enter a currency.
+0x44f23a	Please enter a GUID.
+0x44f264	Please enter a time.
+0x44f28e	Please enter a date.
+0x44f2c0	Unexpected file format.
+0x44f2f0	%1
+Cannot find this file.
+Please verify that the correct path and file name are given.
+0x44f39e	Destination disk drive is full.
+0x44f3de	Unable to read from %1, it is opened by someone else.
+0x44f44a	Unable to write to %1, it is read-only or opened by someone else.
+0x44f4ce	An unexpected error occurred while reading %1.
+0x44f52c	An unexpected error occurred while writing %1.
+0x44f59c	%1: %2
+Continue running script?
+0x44f5dc	Dispatch exception: %1
+0x44f640	Unable to read write-only property.
+0x44f688	Unable to write read-only property.
+0x44f6d4	Unable to load mail system support.
+0x44f71c	Mail system DLL is invalid.
+0x44f754	Send Mail failed to send message.
+0x44f7b4	No error occurred.
+0x44f7da	An unknown error occurred while accessing %1.
+0x44f836	%1 was not found.
+0x44f85a	%1 contains an invalid path.
+0x44f894	%1 could not be opened because there are too many open files.
+0x44f910	Access to %1 was denied.
+0x44f942	An invalid file handle was associated with %1.
+0x44f9a0	%1 could not be removed because it is the current directory.
+0x44fa1a	%1 could not be created because the directory is full.
+0x44fa88	Seek failed on %1
+0x44faac	A hardware I/O error was reported while accessing %1.
+0x44fb18	A sharing violation occurred while accessing %1.
+0x44fb7a	A locking violation occurred while accessing %1.
+0x44fbdc	Disk full while accessing %1.
+0x44fc18	An attempt was made to access %1 past its end.
+0x44fc78	No error occurred.
+0x44fc9e	An unknown error occurred while accessing %1.
+0x44fcfa	An attempt was made to write to the reading %1.
+0x44fd5a	An attempt was made to access %1 past its end.
+0x44fdb8	An attempt was made to read from the writing %1.
+0x44fe1a	%1 has a bad format.
+0x44fe44	%1 contained an unexpected object.
+0x44fe8a	%1 contains an incorrect schema.
+0x44fedc	pixels
+0x44ff0a	Uncheck
+0x44ff1a	Check
+0x44ff26	Mixed
+0x45010e	StringFileInfo
+0x450132	040904e4
+0x45014a	Comments
+0x45015c	Lords of the galaxy registration program
+0x4501b6	CompanyName
+0x4501d0	VIPgameszone
+0x4501f2	FileDescription
+0x450214	accessible program
+0x450242	FileVersion
+0x45025c	3.0.0.1
+0x450272	InternalName
+0x45028c	lordsreg.exe
+0x4502ae	LegalCopyright
+0x4502cc	Igor Khmelevtsov and Alina Khmelevtsov
+0x450322	OriginalFilename
+0x450344	lordsreg.exe
+0x450366	ProductName
+0x450380	Lords of the galaxy registraion
+0x4503c6	ProductVersion
+0x4503e4	3.0.0.1
+0x4503fa	VarFileInfo
+0x45041a	Translation

@@ -1,0 +1,1456 @@
+0x4695d4	game.dat
+0x4695e0	%d,%d,%d,%d,%d,%d,%d,%d,%d,%d|
+0x469608	http://vipgameszone.com/lords/demo2.php?product_id=24551711&user_id=%s
+0x469650	enemy\1\signal.vgz
+0x469664	enemy\1\r3.vgz
+0x469674	enemy\1\r2.vgz
+0x469684	enemy\1\r1.vgz
+0x469694	enemy\1\death.vgz
+0x4696a8	enemy\1\success.vgz
+0x4696bc	enemy\1\electronic_gun.vgz
+0x4696d8	enemy\1\monster3.vgz
+0x4696f0	enemy\1\monster2.vgz
+0x469708	enemy\1\monster1.vgz
+0x469720	enemy\1\down.vgz
+0x469734	enemy\1\up.vgz
+0x469744	enemy\1\galaxy_monster.vgz
+0x469760	enemy\2\signal2.vgz
+0x469774	enemy\2\death.vgz
+0x469788	enemy\2\success.vgz
+0x46979c	enemy\2\electronic_gun.vgz
+0x4697b8	enemy\2\monster3.vgz
+0x4697d0	enemy\2\monster2.vgz
+0x4697e8	enemy\2\monster1.vgz
+0x469800	enemy\2\signal.vgz
+0x469814	enemy\2\galaxy_monster.vgz
+0x469830	enemy\3\ship3.vgz
+0x469844	enemy\3\ship2.vgz
+0x469858	enemy\3\ship1.vgz
+0x46986c	enemy\3\signal.vgz
+0x469880	enemy\3\death.vgz
+0x469894	enemy\3\success.vgz
+0x4698a8	enemy\3\gun3.vgz
+0x4698bc	enemy\3\gun2.vgz
+0x4698d0	enemy\3\gun1.vgz
+0x4698e4	enemy\3\load.vgz
+0x4698f8	enemy\3\galaxy_pir.vgz
+0x469910	enemy\3\sh2.vgz
+0x469920	enemy\3\sh1.vgz
+0x469930	enemy\3\sh3.vgz
+0x469954	%s,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d|
+0x469980	%s,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d
+0x4699a4	help\return.vgz
+0x4699b4	help\e1\%d.vgz
+0x4699c4	help\e2\%d.vgz
+0x4699d4	help\e3\%d.vgz
+0x4699e4	help\move5\%d.vgz
+0x4699f8	help\move4\%d.vgz
+0x469a0c	help\move3\%d.vgz
+0x469a20	help\move2\%d.vgz
+0x469a34	help\move1\%d.vgz
+0x469a48	help\level\%d.vgz
+0x469a5c	help\base\%d.vgz
+0x469a70	help\keys.vgz
+0x469a80	score\%c.vgz
+0x469a90	score\%d.vgz
+0x469aa0	game\not_enough.vgz
+0x469ab4	game\made_it.vgz
+0x469ac8	game\return_to_menu.vgz
+0x469ae0	score\SayLivesRemaining.vgz
+0x469afc	score\say_points.vgz
+0x469b14	score\your_current_score.vgz
+0x469b34	score\score_arrows.vgz
+0x469b4c	score\say_final_score.vgz
+0x469b68	score\thousand.vgz
+0x469b7c	score\hundred.vgz
+0x469b90	level\1\no.vgz
+0x469ba0	level\1\yes.vgz
+0x469bb0	move\1\coins.vgz
+0x469bc4	move\4\coin.vgz
+0x469bd4	move\5\puls3.vgz
+0x469be8	move\5\puls2.vgz
+0x469bfc	move\5\puls1.vgz
+0x469c10	move\4\s.vgz
+0x469c20	move\3\sh3.vgz
+0x469c30	move\3\sh2.vgz
+0x469c40	move\3\sh1.vgz
+0x469c50	move\2\beacon2.vgz
+0x469c64	move\2\beacon1.vgz
+0x469c78	move\1\meteor6.vgz
+0x469c8c	move\1\meteor5.vgz
+0x469ca0	move\1\meteor4.vgz
+0x469cb4	move\1\meteor3.vgz
+0x469cc8	move\1\meteor2.vgz
+0x469cdc	move\1\meteor1.vgz
+0x469cf0	Learn\return.vgz
+0x469d04	Learn\error.vgz
+0x469d14	Learn\success.vgz
+0x469d28	Learn\coins.vgz
+0x469d38	Learn\coin.vgz
+0x469d48	Learn\erobot3.vgz
+0x469d5c	Learn\erobot2.vgz
+0x469d70	Learn\erobot1.vgz
+0x469d84	Learn\pship3.vgz
+0x469d98	Learn\pship2.vgz
+0x469dac	Learn\pship1.vgz
+0x469dc0	Learn\tsignal.vgz
+0x469dd4	Learn\mon3.vgz
+0x469de4	Learn\mon2.vgz
+0x469df4	Learn\mon1.vgz
+0x469e04	Learn\puls3.vgz
+0x469e14	Learn\puls2.vgz
+0x469e24	Learn\puls1.vgz
+0x469e34	Learn\echo.vgz
+0x469e44	Learn\bhole3.vgz
+0x469e58	Learn\bhole2.vgz
+0x469e6c	Learn\bhole1.vgz
+0x469e80	Learn\rbeacon.vgz
+0x469e94	Learn\lbeacon.vgz
+0x469ea8	Learn\met6.vgz
+0x469eb8	Learn\met5.vgz
+0x469ec8	Learn\met4.vgz
+0x469ed8	Learn\met3.vgz
+0x469ee8	Learn\met2.vgz
+0x469ef8	Learn\met1.vgz
+0x469f08	Learn\keys.vgz
+0x469f37	@%sgame\wait.wav
+0x469f48	Level\1\no.vgz
+0x469f58	Level\1\yes.vgz
+0x469f68	Level\1\not_resources.vgz
+0x469f84	Level\1\not_money.vgz
+0x469f9c	Level\1\choose_sum.vgz
+0x469fb4	Level\1\100.vgz
+0x469fc4	Level\1\75.vgz
+0x469fd4	Level\1\50.vgz
+0x469fe4	Level\1\25.vgz
+0x469ff4	Level\1\choose_weapon.vgz
+0x46a010	Level\1\choose_food.vgz
+0x46a028	Level\1\choose_water.vgz
+0x46a044	Level\1\choose_ox.vgz
+0x46a05c	Level\1\choose_mach.vgz
+0x46a074	Level\1\choose_fuel.vgz
+0x46a08c	Level\1\close_menu3.vgz
+0x46a0a4	Level\1\repay_loan.vgz
+0x46a0bc	Level\1\take_loan.vgz
+0x46a0d4	Level\1\get_money.vgz
+0x46a0ec	Level\1\money_to_bank.vgz
+0x46a108	Level\1\check_loan.vgz
+0x46a120	Level\1\check_bank.vgz
+0x46a138	Level\1\check_cash.vgz
+0x46a150	Level\1\m_menu.vgz
+0x46a164	Level\1\close_st_menu2.vgz
+0x46a180	Level\1\weapon_100_2.vgz
+0x46a19c	Level\1\weapon_75_2.vgz
+0x46a1b4	Level\1\weapon_50_2.vgz
+0x46a1cc	Level\1\weapon_25_2.vgz
+0x46a1e4	Level\1\weapon_0_2.vgz
+0x46a1fc	Level\1\food_100_2.vgz
+0x46a214	Level\1\food_75_2.vgz
+0x46a22c	Level\1\food_50_2.vgz
+0x46a244	Level\1\food_25_2.vgz
+0x46a25c	Level\1\food_0_2.vgz
+0x46a274	Level\1\water_100_2.vgz
+0x46a28c	Level\1\water_75_2.vgz
+0x46a2a4	Level\1\water_50_2.vgz
+0x46a2bc	Level\1\water_25_2.vgz
+0x46a2d4	Level\1\water_0_2.vgz
+0x46a2ec	Level\1\ox_100_2.vgz
+0x46a304	Level\1\ox_75_2.vgz
+0x46a318	Level\1\ox_50_2.vgz
+0x46a32c	Level\1\ox_25_2.vgz
+0x46a340	Level\1\ox_0_2.vgz
+0x46a354	Level\1\mach_100_2.vgz
+0x46a36c	Level\1\mach_75_2.vgz
+0x46a384	Level\1\mach_50_2.vgz
+0x46a39c	Level\1\mach_25_2.vgz
+0x46a3b4	Level\1\mach_0_2.vgz
+0x46a3cc	Level\1\fuel_100_2.vgz
+0x46a3e4	Level\1\fuel_75_2.vgz
+0x46a3fc	Level\1\fuel_50_2.vgz
+0x46a414	Level\1\fuel_25_2.vgz
+0x46a42c	Level\1\fuel_0_2.vgz
+0x46a444	Level\1\sh_status.vgz
+0x46a45c	Level\1\close_menu2.vgz
+0x46a474	Level\1\get_st2.vgz
+0x46a488	Level\1\buy_weapon2.vgz
+0x46a4a0	Level\1\buy_food2.vgz
+0x46a4b8	Level\1\buy_water2.vgz
+0x46a4d0	Level\1\buy_oxygen2.vgz
+0x46a4e8	Level\1\buy_mach2.vgz
+0x46a500	Level\1\buy_fuel2.vgz
+0x46a518	Level\1\move_to_pl.vgz
+0x46a530	Level\1\ship_menu.vgz
+0x46a548	Level\1\menu_close.vgz
+0x46a560	Level\1\menu_open.vgz
+0x46a578	Level\1\base.vgz
+0x46a58c	Level\1\e10.vgz
+0x46a59c	Level\1\e9.vgz
+0x46a5ac	Level\1\e8.vgz
+0x46a5bc	Level\1\e7.vgz
+0x46a5cc	Level\1\e6.vgz
+0x46a5dc	Level\1\e5.vgz
+0x46a5ec	Level\1\e4.vgz
+0x46a5fc	Level\1\e3.vgz
+0x46a60c	Level\1\e2.vgz
+0x46a61c	Level\1\e1.vgz
+0x46a62c	Level\1\bgrn1_2.vgz
+0x46a640	Level\1\bgrn1_1.vgz
+0x46a654	Level\1\bgrn1.vgz
+0x46a668	Level\2\sell.vgz
+0x46a67c	Level\1\exchange.vgz
+0x46a694	Level\14\tel2.vgz
+0x46a6a8	Level\2\p_100.vgz
+0x46a6bc	Level\2\p_75.vgz
+0x46a6d0	Level\2\p_50.vgz
+0x46a6e4	Level\2\p_25.vgz
+0x46a6f8	Level\6\p_choose_oxygen.vgz
+0x46a714	Level\6\p_choose_water.vgz
+0x46a730	Level\2\close_st_menu.vgz
+0x46a74c	Level\6\ox_100.vgz
+0x46a760	Level\6\ox_75.vgz
+0x46a774	Level\6\ox_50.vgz
+0x46a788	Level\6\ox_25.vgz
+0x46a79c	Level\6\ox_0.vgz
+0x46a7b0	Level\6\water_100.vgz
+0x46a7c8	Level\6\water_75.vgz
+0x46a7e0	Level\6\water_50.vgz
+0x46a7f8	Level\6\water_25.vgz
+0x46a810	Level\6\water_0.vgz
+0x46a824	Level\2\pl_status.vgz
+0x46a83c	Level\1\special_help.vgz
+0x46a858	Level\2\close_menu.vgz
+0x46a870	Level\2\get_st.vgz
+0x46a884	Level\6\buy_ox.vgz
+0x46a898	Level\6\buy_water.vgz
+0x46a8b0	Level\2\return_pl.vgz
+0x46a8c8	Level\2\buy_pl.vgz
+0x46a8dc	Level\2\pl_menu.vgz
+0x46a8f0	Level\2\free_pl.vgz
+0x46a904	Level\2\your_pl.vgz
+0x46a918	Level\2\pay4.vgz
+0x46a92c	Level\2\pay3.vgz
+0x46a940	Level\2\pay2.vgz
+0x46a954	Level\2\pay1.vgz
+0x46a968	Level\10\m4.vgz
+0x46a978	Level\10\m3.vgz
+0x46a988	Level\10\m2.vgz
+0x46a998	Level\10\m1.vgz
+0x46a9a8	Level\2\arive.vgz
+0x46a9bc	Level\10\e10.vgz
+0x46a9d0	Level\10\e9.vgz
+0x46a9e0	Level\10\e8.vgz
+0x46a9f0	Level\10\e7.vgz
+0x46aa00	Level\10\e6.vgz
+0x46aa10	Level\10\e5.vgz
+0x46aa20	Level\10\e4.vgz
+0x46aa30	Level\10\e3.vgz
+0x46aa40	Level\10\e2.vgz
+0x46aa50	Level\10\e1.vgz
+0x46aa60	Level\10\bgrn1_2.vgz
+0x46aa78	Level\10\bgrn1_1.vgz
+0x46aa90	Level\10\bgrn1.vgz
+0x46aaa4	Level\2\p_choose_mach.vgz
+0x46aac0	Level\2\p_choose_fuel.vgz
+0x46aadc	Level\2\mach_100.vgz
+0x46aaf4	Level\2\mach_75.vgz
+0x46ab08	Level\2\mach_50.vgz
+0x46ab1c	Level\2\mach_25.vgz
+0x46ab30	Level\2\mach_0.vgz
+0x46ab44	Level\2\fuel_100.vgz
+0x46ab5c	Level\2\fuel_75.vgz
+0x46ab70	Level\2\fuel_50.vgz
+0x46ab84	Level\2\fuel_25.vgz
+0x46ab98	Level\2\fuel_0.vgz
+0x46abac	Level\2\buy_mach.vgz
+0x46abc4	Level\2\buy_fuel.vgz
+0x46abdc	Level\11\agr4.vgz
+0x46abf0	Level\11\agr3.vgz
+0x46ac04	Level\11\agr2.vgz
+0x46ac18	Level\11\agr1.vgz
+0x46ac2c	Level\11\e10.vgz
+0x46ac40	Level\11\e9.vgz
+0x46ac50	Level\11\e8.vgz
+0x46ac60	Level\11\e7.vgz
+0x46ac70	Level\11\e6.vgz
+0x46ac80	Level\11\e5.vgz
+0x46ac90	Level\11\e4.vgz
+0x46aca0	Level\11\e3.vgz
+0x46acb0	Level\11\e2.vgz
+0x46acc0	Level\11\e1.vgz
+0x46acd0	Level\11\bgrn1_2.vgz
+0x46ace8	Level\11\bgrn1_1.vgz
+0x46ad00	Level\11\bgrn1.vgz
+0x46ad14	Level\12\fact4.vgz
+0x46ad28	Level\12\fact3.vgz
+0x46ad3c	Level\12\fact2.vgz
+0x46ad50	Level\12\fact1.vgz
+0x46ad64	Level\12\e10.vgz
+0x46ad78	Level\12\e9.vgz
+0x46ad88	Level\12\e8.vgz
+0x46ad98	Level\12\e7.vgz
+0x46ada8	Level\12\e6.vgz
+0x46adb8	Level\12\e5.vgz
+0x46adc8	Level\12\e4.vgz
+0x46add8	Level\12\e3.vgz
+0x46ade8	Level\12\e2.vgz
+0x46adf8	Level\12\e1.vgz
+0x46ae08	Level\12\bgrn1_2.vgz
+0x46ae20	Level\12\bgrn1_1.vgz
+0x46ae38	Level\12\bgrn1.vgz
+0x46ae4c	Level\3\pl_choose_weapon.vgz
+0x46ae6c	Level\3\pl_choose_food.vgz
+0x46ae88	Level\3\weapon_100.vgz
+0x46aea0	Level\3\weapon_75.vgz
+0x46aeb8	Level\3\weapon_50.vgz
+0x46aed0	Level\3\weapon_25.vgz
+0x46aee8	Level\3\weapon_0.vgz
+0x46af00	Level\3\food_100.vgz
+0x46af18	Level\3\food_75.vgz
+0x46af2c	Level\3\food_50.vgz
+0x46af40	Level\3\food_25.vgz
+0x46af54	Level\3\food_0.vgz
+0x46af68	Level\3\buy_weapon.vgz
+0x46af80	Level\3\buy_food.vgz
+0x46af98	Level\13\syn4.vgz
+0x46afac	Level\13\syn3.vgz
+0x46afc0	Level\13\syn2.vgz
+0x46afd4	Level\13\syn1.vgz
+0x46afe8	Level\13\e10.vgz
+0x46affc	Level\13\e9.vgz
+0x46b00c	Level\13\e8.vgz
+0x46b01c	Level\13\e7.vgz
+0x46b02c	Level\13\e6.vgz
+0x46b03c	Level\13\e5.vgz
+0x46b04c	Level\13\e4.vgz
+0x46b05c	Level\13\e3.vgz
+0x46b06c	Level\13\e2.vgz
+0x46b07c	Level\13\e1.vgz
+0x46b08c	Level\13\bgrn1_2.vgz
+0x46b0a4	Level\13\bgrn1_1.vgz
+0x46b0bc	Level\13\bgrn1.vgz
+0x46b0d0	Level\14\tel.vgz
+0x46b0e4	Level\14\close_m_t.vgz
+0x46b0fc	Level\14\market.vgz
+0x46b110	Level\14\truck_st.vgz
+0x46b128	Level\14\base.vgz
+0x46b13c	Level\14\choose_dest.vgz
+0x46b158	Level\14\teleportation.vgz
+0x46b174	Level\14\ts10.vgz
+0x46b188	Level\14\ts9.vgz
+0x46b19c	Level\14\ts8.vgz
+0x46b1b0	Level\14\ts7.vgz
+0x46b1c4	Level\14\ts6.vgz
+0x46b1d8	Level\14\ts5.vgz
+0x46b1ec	Level\14\ts4.vgz
+0x46b200	Level\14\ts3.vgz
+0x46b214	Level\14\ts2.vgz
+0x46b228	Level\14\ts1.vgz
+0x46b23c	Level\14\e10.vgz
+0x46b250	Level\14\e9.vgz
+0x46b260	Level\14\e8.vgz
+0x46b270	Level\14\e7.vgz
+0x46b280	Level\14\e6.vgz
+0x46b290	Level\14\e5.vgz
+0x46b2a0	Level\14\e4.vgz
+0x46b2b0	Level\14\e3.vgz
+0x46b2c0	Level\14\e2.vgz
+0x46b2d0	Level\14\e1.vgz
+0x46b2e0	Level\14\bgrn1_2.vgz
+0x46b2f8	Level\14\bgrn1_1.vgz
+0x46b310	Level\14\bgrn1.vgz
+0x46b324	Level\15\truck.vgz
+0x46b338	Level\15\order.vgz
+0x46b34c	Level\15\trs6.vgz
+0x46b360	Level\15\trs5.vgz
+0x46b374	Level\15\trs4.vgz
+0x46b388	Level\15\trs3.vgz
+0x46b39c	Level\15\trs2.vgz
+0x46b3b0	Level\15\trs1.vgz
+0x46b3c4	Level\15\e10.vgz
+0x46b3d8	Level\15\e9.vgz
+0x46b3e8	Level\15\e8.vgz
+0x46b3f8	Level\15\e7.vgz
+0x46b408	Level\15\e6.vgz
+0x46b418	Level\15\e5.vgz
+0x46b428	Level\15\e4.vgz
+0x46b438	Level\15\e3.vgz
+0x46b448	Level\15\e2.vgz
+0x46b458	Level\15\e1.vgz
+0x46b468	Level\15\bgrn1_2.vgz
+0x46b480	Level\15\bgrn1_1.vgz
+0x46b498	Level\15\bgrn1.vgz
+0x46b4ac	Level\2\ox4.vgz
+0x46b4bc	Level\2\ox3.vgz
+0x46b4cc	Level\2\ox2.vgz
+0x46b4dc	Level\2\ox1.vgz
+0x46b4ec	Level\2\e10.vgz
+0x46b4fc	Level\2\e9.vgz
+0x46b50c	Level\2\e8.vgz
+0x46b51c	Level\2\e7.vgz
+0x46b52c	Level\2\e6.vgz
+0x46b53c	Level\2\e5.vgz
+0x46b54c	Level\2\e4.vgz
+0x46b55c	Level\2\e3.vgz
+0x46b56c	Level\2\e2.vgz
+0x46b57c	Level\2\e1.vgz
+0x46b58c	Level\2\bgrn1_2.vgz
+0x46b5a0	Level\2\bgrn1_1.vgz
+0x46b5b4	Level\2\bgrn1.vgz
+0x46b5c8	Level\3\wood4.vgz
+0x46b5dc	Level\3\wood3.vgz
+0x46b5f0	Level\3\wood2.vgz
+0x46b604	Level\3\wood1.vgz
+0x46b618	Level\3\e10.vgz
+0x46b628	Level\3\e9.vgz
+0x46b638	Level\3\e8.vgz
+0x46b648	Level\3\e7.vgz
+0x46b658	Level\3\e6.vgz
+0x46b668	Level\3\e5.vgz
+0x46b678	Level\3\e4.vgz
+0x46b688	Level\3\e3.vgz
+0x46b698	Level\3\e2.vgz
+0x46b6a8	Level\3\e1.vgz
+0x46b6b8	Level\3\bgrn1_2.vgz
+0x46b6cc	Level\3\bgrn1_1.vgz
+0x46b6e0	Level\3\bgrn1.vgz
+0x46b6f4	Level\4\water4.vgz
+0x46b708	Level\4\water3.vgz
+0x46b71c	Level\4\water2.vgz
+0x46b730	Level\4\water1.vgz
+0x46b744	Level\4\e10.vgz
+0x46b754	Level\4\e9.vgz
+0x46b764	Level\4\e8.vgz
+0x46b774	Level\4\e7.vgz
+0x46b784	Level\4\e6.vgz
+0x46b794	Level\4\e5.vgz
+0x46b7a4	Level\4\e4.vgz
+0x46b7b4	Level\4\e3.vgz
+0x46b7c4	Level\4\e2.vgz
+0x46b7d4	Level\4\e1.vgz
+0x46b7e4	Level\4\bgrn1_2.vgz
+0x46b7f8	Level\4\bgrn1_1.vgz
+0x46b80c	Level\4\bgrn1.vgz
+0x46b820	Level\5\s4.vgz
+0x46b830	Level\5\s3.vgz
+0x46b840	Level\5\s2.vgz
+0x46b850	Level\5\s1.vgz
+0x46b860	Level\5\e10.vgz
+0x46b870	Level\5\e9.vgz
+0x46b880	Level\5\e8.vgz
+0x46b890	Level\5\e7.vgz
+0x46b8a0	Level\5\e6.vgz
+0x46b8b0	Level\5\e5.vgz
+0x46b8c0	Level\5\e4.vgz
+0x46b8d0	Level\5\e3.vgz
+0x46b8e0	Level\5\e2.vgz
+0x46b8f0	Level\5\e1.vgz
+0x46b900	Level\5\bgrn1_2.vgz
+0x46b914	Level\5\bgrn1_1.vgz
+0x46b928	Level\5\bgrn1.vgz
+0x46b93c	Level\6\r4.vgz
+0x46b94c	Level\6\r3.vgz
+0x46b95c	Level\6\r2.vgz
+0x46b96c	Level\6\r1.vgz
+0x46b97c	Level\6\e10.vgz
+0x46b98c	Level\6\e9.vgz
+0x46b99c	Level\6\e8.vgz
+0x46b9ac	Level\6\e7.vgz
+0x46b9bc	Level\6\e6.vgz
+0x46b9cc	Level\6\e5.vgz
+0x46b9dc	Level\6\e4.vgz
+0x46b9ec	Level\6\e3.vgz
+0x46b9fc	Level\6\e2.vgz
+0x46ba0c	Level\6\e1.vgz
+0x46ba1c	Level\6\bgrn1_2.vgz
+0x46ba30	Level\6\bgrn1_1.vgz
+0x46ba44	Level\6\bgrn1.vgz
+0x46ba58	Level\7\r4.vgz
+0x46ba68	Level\7\r3.vgz
+0x46ba78	Level\7\r2.vgz
+0x46ba88	Level\7\r1.vgz
+0x46ba98	Level\7\bgrn1_2.vgz
+0x46baac	Level\7\bgrn1_1.vgz
+0x46bac0	Level\7\bgrn1.vgz
+0x46bad4	Level\7\e5.vgz
+0x46bae4	Level\7\e4.vgz
+0x46baf4	Level\7\e3.vgz
+0x46bb04	Level\7\e2.vgz
+0x46bb14	Level\7\e1.vgz
+0x46bb24	Level\8\sp4.vgz
+0x46bb34	Level\8\sp3.vgz
+0x46bb44	Level\8\sp2.vgz
+0x46bb54	Level\8\sp1.vgz
+0x46bb64	Level\8\e10.vgz
+0x46bb74	Level\8\e9.vgz
+0x46bb84	Level\8\e8.vgz
+0x46bb94	Level\8\e7.vgz
+0x46bba4	Level\8\e6.vgz
+0x46bbb4	Level\8\e5.vgz
+0x46bbc4	Level\8\e4.vgz
+0x46bbd4	Level\8\e3.vgz
+0x46bbe4	Level\8\e2.vgz
+0x46bbf4	Level\8\e1.vgz
+0x46bc04	Level\8\bgrn1_2.vgz
+0x46bc18	Level\8\bgrn1_1.vgz
+0x46bc2c	Level\8\bgrn1.vgz
+0x46bc40	Level\9\m4.vgz
+0x46bc50	Level\9\m3.vgz
+0x46bc60	Level\9\m2.vgz
+0x46bc70	Level\9\m1.vgz
+0x46bc80	Level\9\e10.vgz
+0x46bc90	Level\9\e9.vgz
+0x46bca0	Level\9\e8.vgz
+0x46bcb0	Level\9\e7.vgz
+0x46bcc0	Level\9\e6.vgz
+0x46bcd0	Level\9\e5.vgz
+0x46bce0	Level\9\e4.vgz
+0x46bcf0	Level\9\e3.vgz
+0x46bd00	Level\9\e2.vgz
+0x46bd10	Level\9\e1.vgz
+0x46bd20	Level\9\bgrn1_2.vgz
+0x46bd34	Level\9\bgrn1_1.vgz
+0x46bd48	Level\9\bgrn1.vgz
+0x46bd5c	map\close.vgz
+0x46bd6c	map\take.vgz
+0x46bd7c	map\your.vgz
+0x46bd8c	map\free.vgz
+0x46bd9c	map\pos.vgz
+0x46bda8	map\map.vgz
+0x46bdb4	map\bgrn.vgz
+0x46bdc4	Map\close_list.vgz
+0x46bdd8	Map\take.vgz
+0x46bde8	Map\your.vgz
+0x46bdf8	Map\free.vgz
+0x46be08	Map\pos.vgz
+0x46be14	Map\your_list.vgz
+0x46be28	Map\bgrn.vgz
+0x46be38	Map\free_list.vgz
+0x46c248	DSound not created
+0x46c25c	Error!
+0x46c264	%sgame\clock.wav
+0x46c27c	%sconfig.dat
+0x46c28c	Lords of the galaxy manager
+0x46c2a8	Lords of the galaxy
+0x46c2bc	game\demo.wav
+0x46c368	move\1\sp_help.vgz
+0x46c37c	move\1\get.vgz
+0x46c38c	move\1\signal.vgz
+0x46c3a0	move\1\lost_direction.vgz
+0x46c3bc	move\1\crash.vgz
+0x46c3d0	move\1\left.vgz
+0x46c3e0	move\1\right.vgz
+0x46c3f4	move\1\right_dir.vgz
+0x46c40c	move\1\meteorites.vgz
+0x46c424	move\1\move.vgz
+0x46c434	move\1\e10.vgz
+0x46c444	move\1\e9.vgz
+0x46c454	move\1\e8.vgz
+0x46c464	move\1\e7.vgz
+0x46c474	move\1\e6.vgz
+0x46c484	move\1\e5.vgz
+0x46c494	move\1\e4.vgz
+0x46c4a4	move\1\e3.vgz
+0x46c4b4	move\1\e2.vgz
+0x46c4c4	move\1\e1.vgz
+0x46c4d4	move\1\bgrn1_2.vgz
+0x46c4e8	move\1\bgrn1_1.vgz
+0x46c4fc	move\1\bgrn1.vgz
+0x46c510	move\2\signal.vgz
+0x46c524	move\2\load.vgz
+0x46c534	move\2\lost_p.vgz
+0x46c548	move\2\p4.vgz
+0x46c558	move\2\p3.vgz
+0x46c568	move\2\p2.vgz
+0x46c578	move\2\p1.vgz
+0x46c588	move\2\galaxy_cur.vgz
+0x46c5a0	move\2\bgrn1.vgz
+0x46c5b4	move\3\h3.vgz
+0x46c5c4	move\3\h2.vgz
+0x46c5d4	move\3\h1.vgz
+0x46c5e4	move\3\signal.vgz
+0x46c5f8	move\3\err.vgz
+0x46c608	move\3\success.vgz
+0x46c61c	move\3\gun3.vgz
+0x46c62c	move\3\gun2.vgz
+0x46c63c	move\3\gun1.vgz
+0x46c64c	move\3\light_jmp.vgz
+0x46c664	move\3\bgrn1.vgz
+0x46c678	move\4\signal.vgz
+0x46c68c	move\4\west.vgz
+0x46c69c	move\4\south.vgz
+0x46c6b0	move\4\east.vgz
+0x46c6c0	move\4\north.vgz
+0x46c6d4	move\4\maze.vgz
+0x46c6e4	move\4\bgrn1.vgz
+0x46c6f8	move\5\p3.vgz
+0x46c708	move\5\p2.vgz
+0x46c718	move\5\p1.vgz
+0x46c728	move\5\success.vgz
+0x46c73c	move\5\puls.vgz
+0x46c74c	move\5\bgrn1.vgz
+0x46c760	Application can't work with this operating system
+0x46c794	Application can't work with %s operating system
+0x46c7c4	Unknown exception
+0x46c814	DeviceID
+0x46c828	Select * from Win32_IDEController
+0x46c86c	ReleaseDate
+0x46c884	Select * from Win32_BIOS
+0x46c8b8	Select * from Win32_OperatingSystem
+0x46c900	InstallDate
+0x46c918	&gname=
+0x46c928	http://vipgameszone.com/lords/game/whole_game.php?log=
+0x46c960	&gdat=
+0x46c968	http://vipgameszone.com/lords/game/gamer_data.php?log=
+0x46c9a0	http://vipgameszone.com/lords/game/get_rent.php?log=
+0x46c9d8	&money=
+0x46c9e0	&nmb=
+0x46c9e8	http://vipgameszone.com/lords/game/send_money.php?log=
+0x46ca20	&gnmb=
+0x46ca28	&pnmb=
+0x46ca30	http://vipgameszone.com/lords/game/buy_planet.php?log=
+0x46ca68	http://vipgameszone.com/lords/game/return_planet.php?log=
+0x46caa4	&pdat=
+0x46caac	http://vipgameszone.com/lords/game/planet_data.php?log=
+0x46cae4	http://vipgameszone.com/lords/game/planets_data.php?log=
+0x46cb24	http://vipgameszone.com/lords/game/check_circle.php?log=
+0x46cb60	http://vipgameszone.com/lords/game/add_circle.php?log=
+0x46cb98	&score=
+0x46cba0	&log=
+0x46cba8	&last_name=
+0x46cbb4	http://vipgameszone.com/lords/top1.php?first_name=
+0x46cbe8	menu\bgrn.vgz
+0x46cbf8	menu\quit.vgz
+0x46cc08	menu\get_id.vgz
+0x46cc18	menu\unavailable.vgz
+0x46cc30	menu\test_speakers.vgz
+0x46cc48	menu\send_score.vgz
+0x46cc5c	menu\train.vgz
+0x46cc6c	menu\learn.vgz
+0x46cc7c	menu\g_m.vgz
+0x46cc8c	menu\game.vgz
+0x46cc9c	menu\arrows.vgz
+0x46ccac	%sGameManager.exe
+0x46cccc	lgeang
+0x46ccd4	lgeji
+0x46ccdc	Software\EANG
+0x46ccec	Software\EJI
+0x46ccfc	level\15\trs%d_1.vgz
+0x46cd14	level\14\ts%d_1.vgz
+0x46cd28	level\13\syn%d_1.vgz
+0x46cd40	level\12\fact%d_1.vgz
+0x46cd58	level\11\agr%d_1.vgz
+0x46cd70	level\10\m%d_1.vgz
+0x46cd84	level\9\m%d_1.vgz
+0x46cd98	level\8\sp%d_1.vgz
+0x46cdac	level\7\r%d_1.vgz
+0x46cdc0	level\6\r%d_1.vgz
+0x46cdd4	level\5\s%d_1.vgz
+0x46cde8	level\4\water%d_1.vgz
+0x46ce00	level\3\wood%d_1.vgz
+0x46ce18	level\2\ox%d_1.vgz
+0x46ce2c	level\1\base_1.vgz
+0x46ce40	level\1\must_move.vgz
+0x46ce5f	?%d,%d,%d,%d,%d,%d,%d,%d,%d,%d
+0x46ce80	game/game_over6.vgz
+0x46ce94	game/game_over5.vgz
+0x46cea8	game/game_over4.vgz
+0x46cebc	game/game_over3.vgz
+0x46ced0	game/game_over2.vgz
+0x46cee4	game/game_over1.vgz
+0x46cef8	game/game_over.vgz
+0x46cf1a	 ATestSpk\f_right1.vgz
+0x46cf34	TestSpk\f_left1.vgz
+0x46cf48	TestSpk\f_right.vgz
+0x46cf5c	TestSpk\f_left.vgz
+0x46cf70	Training\return.vgz
+0x46cf84	Training\e_robots.vgz
+0x46cf9c	Training\g_pirates.vgz
+0x46cfb4	Training\g_monstr.vgz
+0x46cfcc	Training\puls.vgz
+0x46cfe0	Training\light_jump.vgz
+0x46cff8	Training\maze.vgz
+0x46d00c	Training\gal_cur.vgz
+0x46d024	Training\meteorites.vgz
+0x46d03c	Training\keys.vgz
+0x46d050	Microsoft Win32s
+0x46d064	Microsoft Windows Millennium Edition
+0x46d090	Microsoft Windows 98
+0x46d0a8	 OSR2
+0x46d0b0	Microsoft Windows 95
+0x46d0c8	 Server 4.0
+0x46d0d4	 Server 4.0, Enterprise Edition
+0x46d0f4	 Server
+0x46d0fc	 Advanced Server
+0x46d110	 Datacenter Server
+0x46d124	 Standard Edition
+0x46d138	 Web Edition
+0x46d148	 Enterprise Edition
+0x46d15c	 Datacenter Edition
+0x46d170	 Professional
+0x46d180	 Home Edition
+0x46d190	 Workstation 4.0
+0x46d1a4	Microsoft Windows NT
+0x46d1bc	Microsoft Windows 2000
+0x46d1d4	Microsoft Windows XP
+0x46d1ec	Microsoft Windows Server 2003 Family
+0x46d363	YCInvalidArgException
+0x46d37c	CNotSupportedException
+0x46d394	CMemoryException
+0x46d3a8	CException
+0x46d478	COleException
+0x46d4c0	DISPLAY
+0x46d4e0	CFile
+0x46d57c	%s (%s:%d)
+0x46d588	%s (%s:%d)
+%s
+0x46d598	Exception thrown in destructor
+0x46d5b8	f:\rtm\vctools\vc7libs\ship\atlmfc\src\mfc\filecore.cpp
+0x46d5f0	CWinApp
+0x46d5f8	Settings
+0x46d604	PreviewPages
+0x46d698	DeactivateActCtx
+0x46d6ac	ActivateActCtx
+0x46d6bc	ReleaseActCtx
+0x46d6cc	CreateActCtxA
+0x46d6dc	KERNEL32
+0x46d6e8	Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+0x46d724	NoRun
+0x46d72c	NoDrives
+0x46d738	RestrictRun
+0x46d744	NoNetConnectDisconnect
+0x46d75c	NoRecentDocsHistory
+0x46d770	NoClose
+0x46d778	Software\Microsoft\Windows\CurrentVersion\Policies\Network
+0x46d7b4	NoEntireNetwork
+0x46d7c4	Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32
+0x46d800	NoPlacesBar
+0x46d80c	NoBackButton
+0x46d81c	NoFileMru
+0x46d8e8	ntdll.dll
+0x46d8f8	Control Panel\Desktop\ResourceLocale
+0x46d920	GetSystemDefaultUILanguage
+0x46d93c	GetUserDefaultUILanguage
+0x46d958	kernel32.dll
+0x46d970	CCmdTarget
+0x46da5c	CWinThread
+0x46db0c	Software\
+0x46db18	CDialog
+0x46dd70	MS Shell Dlg
+0x46dd90	AfxWnd80s
+0x46dd9c	AfxControlBar80s
+0x46ddb0	AfxMDIFrame80s
+0x46ddc0	AfxFrameOrView80s
+0x46ddd4	AfxOleControl80s
+0x46dde8	AfxOldWndProc423
+0x46de20	EnumDisplayDevicesA
+0x46de34	GetMonitorInfoA
+0x46de44	EnumDisplayMonitors
+0x46de58	MonitorFromPoint
+0x46de6c	MonitorFromRect
+0x46de7c	MonitorFromWindow
+0x46de90	GetSystemMetrics
+0x46dea4	USER32
+0x46dec0	accChildCount
+0x46dedc	accChild
+0x46def0	accName
+0x46df00	accValue
+0x46df14	accDescription
+0x46df34	accRole
+0x46df44	accState
+0x46df58	accHelp
+0x46df68	accHelpTopic
+0x46df84	accKeyboardShortcut
+0x46dfac	accFocus
+0x46dfc0	accSelection
+0x46dfdc	accDefaultAction
+0x46e000	accSelect
+0x46e014	accLocation
+0x46e02c	accNavigate
+0x46e044	accHitTest
+0x46e05c	accDoDefaultAction
+0x46e28c	InitCommonControls
+0x46e2a0	InitCommonControlsEx
+0x46e2b8	HtmlHelpA
+0x46e2c4	hhctrl.ocx
+0x46e3d4	#32768
+0x46e3e0	f:\rtm\vctools\vc7libs\ship\atlmfc\include\afxwin2.inl
+0x46e6f0	commctrl_DragListMsg
+0x46e708	CreateActCtxW
+0x46e740	comctl32.dll
+0x46e758	comdlg32.dll
+0x46e770	CBitmap
+0x46e778	CGdiObject
+0x46e784	CPaintDC
+0x46e794	CUserException
+0x46e7a4	CResourceException
+0x46e994	CMenu
+0x46e9d0	CObject
+0x46e9d8	Delete
+0x46e9e0	NoRemove
+0x46e9ec	ForceRemove
+0x46ea50	CArchiveException
+0x46ea9c	CFileException
+0x46eae0	NotifyWinEvent
+0x46eaf0	user32.dll
+0x46eafc	software
+0x46eb10	System
+0x46eb18	CMapPtrToPtr
+0x46eb58	CByteArray
+0x46eb74	MSWHEEL_ROLLMSG
+0x46eb84	CObArray
+0x46eba4	CPtrArray
+0x46ebfc	bad allocation
+0x46ec40	CorExitProcess
+0x46ec50	mscoree.dll
+0x46ece4	EncodePointer
+0x46ecf4	KERNEL32.DLL
+0x46ed04	DecodePointer
+0x46ed14	FlsFree
+0x46ed1c	FlsSetValue
+0x46ed28	FlsGetValue
+0x46ed34	FlsAlloc
+0x46ed50	bad exception
+0x46ed68	(null)
+0x46ed78	(null)
+0x46ede0	e+000
+0x46edf6	GAIsProcessorFeaturePresent
+0x46ee14	runtime error 
+0x46ee28	TLOSS error
+
+0x46ee38	SING error
+
+0x46ee48	DOMAIN error
+
+0x46ee58	R6034
+An application has made an attempt to load the C runtime library incorrectly.
+Please contact the application's support team for more information.
+
+0x46eef8	R6033
+- Attempt to use MSIL code from this assembly during native code initialization
+This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
+
+0x46eff0	R6032
+- not enough space for locale information
+
+0x46f028	R6031
+- Attempt to initialize the CRT more than once.
+This indicates a bug in your application.
+
+0x46f08c	R6030
+- CRT not initialized
+
+0x46f0ac	R6028
+- unable to initialize heap
+
+0x46f0d4	R6027
+- not enough space for lowio initialization
+
+0x46f10c	R6026
+- not enough space for stdio initialization
+
+0x46f144	R6025
+- pure virtual function call
+
+0x46f16c	R6024
+- not enough space for _onexit/atexit table
+
+0x46f1a4	R6019
+- unable to open console device
+
+0x46f1d0	R6018
+- unexpected heap error
+
+0x46f1f4	R6017
+- unexpected multithread lock error
+
+0x46f224	R6016
+- not enough space for thread data
+
+0x46f250	
+This application has requested the Runtime to terminate it in an unusual way.
+Please contact the application's support team for more information.
+
+0x46f2e8	R6009
+- not enough space for environment
+
+0x46f314	R6008
+- not enough space for arguments
+
+0x46f340	R6002
+- floating point not loaded
+
+0x46f368	Microsoft Visual C++ Runtime Library
+0x46f398	<program name unknown>
+0x46f3b0	Runtime Error!
+
+Program: 
+0x46f42c	InitializeCriticalSectionAndSpinCount
+0x46f454	SunMonTueWedThuFriSat
+0x46f46c	JanFebMarAprMayJunJulAugSepOctNovDec
+0x46fca0	HH:mm:ss
+0x46fcac	dddd, MMMM dd, yyyy
+0x46fcc0	MM/dd/yy
+0x46fcd4	December
+0x46fce0	November
+0x46fcec	October
+0x46fcf4	September
+0x46fd00	August
+0x46fd18	April
+0x46fd20	March
+0x46fd28	February
+0x46fd34	January
+0x46fd6c	Saturday
+0x46fd78	Friday
+0x46fd80	Thursday
+0x46fd8c	Wednesday
+0x46fd98	Tuesday
+0x46fda0	Monday
+0x46fda8	Sunday
+0x46fdd8	 Complete Object Locator'
+0x46fdf4	 Class Hierarchy Descriptor'
+0x46fe14	 Base Class Array'
+0x46fe28	 Base Class Descriptor at (
+0x46fe44	 Type Descriptor'
+0x46fe58	`local static thread guard'
+0x46fe74	`managed vector copy constructor iterator'
+0x46fea0	`vector vbase copy constructor iterator'
+0x46fecc	`vector copy constructor iterator'
+0x46fef0	`dynamic atexit destructor for '
+0x46ff14	`dynamic initializer for '
+0x46ff30	`eh vector vbase copy constructor iterator'
+0x46ff5c	`eh vector copy constructor iterator'
+0x46ff84	`managed vector destructor iterator'
+0x46ffac	`managed vector constructor iterator'
+0x46ffd4	`placement delete[] closure'
+0x46fff4	`placement delete closure'
+0x470010	`omni callsig'
+0x470020	 delete[]
+0x47002c	 new[]
+0x470034	`local vftable constructor closure'
+0x470058	`local vftable'
+0x470074	`udt returning'
+0x470084	`copy constructor closure'
+0x4700a0	`eh vector vbase constructor iterator'
+0x4700c8	`eh vector destructor iterator'
+0x4700e8	`eh vector constructor iterator'
+0x47010c	`virtual displacement map'
+0x470128	`vector vbase constructor iterator'
+0x47014c	`vector destructor iterator'
+0x47016c	`vector constructor iterator'
+0x47018c	`scalar deleting destructor'
+0x4701ac	`default constructor closure'
+0x4701cc	`vector deleting destructor'
+0x4701ec	`vbase destructor'
+0x470200	`string'
+0x47020c	`local static guard'
+0x470224	`typeof'
+0x470230	`vcall'
+0x470238	`vbtable'
+0x470244	`vftable'
+0x4702c4	operator
+0x4702e8	 delete
+0x4702f8	__unaligned
+0x470304	__restrict
+0x470310	__ptr64
+0x470318	__clrcall
+0x470324	__fastcall
+0x470330	__thiscall
+0x47033c	__stdcall
+0x470348	__pascal
+0x470354	__cdecl
+0x47035c	__based(
+0x4704e8	GetProcessWindowStation
+0x470500	GetUserObjectInformationA
+0x47051c	GetLastActivePopup
+0x470530	GetActiveWindow
+0x470540	MessageBoxA
+0x47054c	USER32.DLL
+0x470558	1#QNAN
+0x470560	1#INF
+0x470568	1#IND
+0x470570	1#SNAN
+0x470578	CONOUT$
+0x4705d0	OLEACC.dll
+0x47829c	DSOUND.dll
+0x4782aa	InternetReadFile
+0x4782be	InternetCloseHandle
+0x4782d4	InternetOpenUrlA
+0x4782e8	InternetOpenA
+0x4782f6	WININET.dll
+0x478304	sndPlaySoundA
+0x478312	WINMM.dll
+0x47831e	SizeofResource
+0x478330	LockResource
+0x478340	LoadResource
+0x478350	FindResourceA
+0x478360	WideCharToMultiByte
+0x478376	Sleep
+0x47837e	WriteFile
+0x47838a	CloseHandle
+0x478398	ReadFile
+0x4783a4	CreateFileA
+0x4783b2	GetModuleFileNameA
+0x4783c8	GetSystemDirectoryA
+0x4783de	GetWindowsDirectoryA
+0x4783f6	InterlockedDecrement
+0x47840e	CreateThread
+0x47841e	WinExec
+0x478428	InterlockedExchange
+0x47843e	MultiByteToWideChar
+0x478454	GetLastError
+0x478464	GetVersion
+0x478472	CompareStringA
+0x478484	CompareStringW
+0x478496	lstrlenA
+0x4784a2	GetVersionExA
+0x4784b2	SetLastError
+0x4784c2	MulDiv
+0x4784cc	LocalFree
+0x4784d8	FormatMessageA
+0x4784ea	GlobalUnlock
+0x4784fa	GlobalLock
+0x478508	GlobalAlloc
+0x478516	GlobalFree
+0x478524	LoadLibraryA
+0x478534	SetFilePointer
+0x478546	FlushFileBuffers
+0x47855a	LockFile
+0x478566	UnlockFile
+0x478574	SetEndOfFile
+0x478584	GetFileSize
+0x478592	GetThreadLocale
+0x4785a4	DuplicateHandle
+0x4785b6	GetCurrentProcess
+0x4785ca	FindClose
+0x4785d6	FindFirstFileA
+0x4785e8	GetVolumeInformationA
+0x478600	GetFullPathNameA
+0x478614	GetProcAddress
+0x478626	GetModuleHandleA
+0x47863a	GlobalDeleteAtom
+0x47864e	FreeLibrary
+0x47865c	lstrcmpA
+0x478668	GetLocaleInfoA
+0x47867a	EnumResourceLanguagesA
+0x478694	ConvertDefaultLocale
+0x4786ac	GetCurrentThreadId
+0x4786c2	GetCurrentThread
+0x4786d6	GlobalAddAtomA
+0x4786e8	GetCurrentProcessId
+0x4786fe	FreeResource
+0x47870e	lstrcmpW
+0x47871a	GlobalFindAtomA
+0x47872c	GlobalGetAtomNameA
+0x478742	GetModuleFileNameW
+0x478758	LocalAlloc
+0x478766	LeaveCriticalSection
+0x47877e	TlsGetValue
+0x47878c	EnterCriticalSection
+0x4787a4	GlobalReAlloc
+0x4787b4	GlobalHandle
+0x4787c4	InitializeCriticalSection
+0x4787e0	TlsAlloc
+0x4787ec	TlsSetValue
+0x4787fa	LocalReAlloc
+0x47880a	DeleteCriticalSection
+0x478822	TlsFree
+0x47882c	InterlockedIncrement
+0x478844	FileTimeToSystemTime
+0x47885c	SetErrorMode
+0x47886c	FileTimeToLocalFileTime
+0x478886	GetFileAttributesA
+0x47889c	GetFileTime
+0x4788aa	WritePrivateProfileStringA
+0x4788c8	GlobalFlags
+0x4788d6	GetCPInfo
+0x4788e2	GetOEMCP
+0x4788ee	RtlUnwind
+0x4788fa	GetSystemTimeAsFileTime
+0x478914	HeapFree
+0x478920	HeapAlloc
+0x47892c	HeapReAlloc
+0x47893a	VirtualAlloc
+0x47894a	GetCommandLineA
+0x47895c	GetProcessHeap
+0x47896e	GetStartupInfoA
+0x478980	RaiseException
+0x478992	ExitProcess
+0x4789a0	HeapSize
+0x4789ac	GetACP
+0x4789b6	TerminateProcess
+0x4789ca	UnhandledExceptionFilter
+0x4789e6	SetUnhandledExceptionFilter
+0x478a04	IsDebuggerPresent
+0x478a18	GetStringTypeA
+0x478a2a	GetStringTypeW
+0x478a3c	HeapDestroy
+0x478a4a	HeapCreate
+0x478a58	VirtualFree
+0x478a66	GetStdHandle
+0x478a76	FreeEnvironmentStringsA
+0x478a90	GetEnvironmentStrings
+0x478aa8	FreeEnvironmentStringsW
+0x478ac2	GetEnvironmentStringsW
+0x478adc	SetHandleCount
+0x478aee	GetFileType
+0x478afc	QueryPerformanceCounter
+0x478b16	GetTickCount
+0x478b26	GetTimeZoneInformation
+0x478b40	LCMapStringA
+0x478b50	LCMapStringW
+0x478b60	GetConsoleCP
+0x478b70	GetConsoleMode
+0x478b82	SetStdHandle
+0x478b92	WriteConsoleA
+0x478ba2	GetConsoleOutputCP
+0x478bb8	WriteConsoleW
+0x478bc8	SetEnvironmentVariableA
+0x478be0	KERNEL32.dll
+0x478bf0	LoadBitmapA
+0x478bfe	AppendMenuA
+0x478c0c	SendMessageA
+0x478c1c	PostMessageA
+0x478c2c	GetSystemMenu
+0x478c3c	GetClientRect
+0x478c4c	SetTimer
+0x478c58	EnableWindow
+0x478c68	LoadIconA
+0x478c74	FindWindowA
+0x478c82	KillTimer
+0x478c8e	MessageBoxA
+0x478c9c	CharUpperA
+0x478caa	GetSubMenu
+0x478cb8	GetMenuItemCount
+0x478ccc	GetMenuItemID
+0x478cdc	GetMenuState
+0x478cec	GetSystemMetrics
+0x478d00	PostQuitMessage
+0x478d12	CheckMenuItem
+0x478d22	EnableMenuItem
+0x478d34	ModifyMenuA
+0x478d42	GetParent
+0x478d4e	GetFocus
+0x478d5a	GetMenuCheckMarkDimensions
+0x478d78	SetMenuItemBitmaps
+0x478d8e	ValidateRect
+0x478d9e	GetCursorPos
+0x478dae	PeekMessageA
+0x478dbe	GetKeyState
+0x478dcc	IsWindowVisible
+0x478dde	GetActiveWindow
+0x478df0	DispatchMessageA
+0x478e04	TranslateMessage
+0x478e18	GetMessageA
+0x478e26	CallNextHookEx
+0x478e38	SetWindowsHookExA
+0x478e4c	SetCursor
+0x478e58	IsWindowEnabled
+0x478e6a	GetLastActivePopup
+0x478e80	GetWindowLongA
+0x478e92	GetWindowThreadProcessId
+0x478eae	EndDialog
+0x478eba	GetNextDlgTabItem
+0x478ece	GetDlgItem
+0x478edc	IsWindow
+0x478ee8	DestroyWindow
+0x478ef8	CreateDialogIndirectParamA
+0x478f16	SetActiveWindow
+0x478f28	GetDesktopWindow
+0x478f3c	GetWindow
+0x478f48	GetWindowRect
+0x478f58	GetWindowPlacement
+0x478f6e	IsIconic
+0x478f7a	SystemParametersInfoA
+0x478f92	SetWindowPos
+0x478fa2	SetWindowLongA
+0x478fb4	CallWindowProcA
+0x478fc6	DefWindowProcA
+0x478fd8	GetDlgCtrlID
+0x478fe8	PtInRect
+0x478ff4	CopyRect
+0x479000	AdjustWindowRectEx
+0x479016	GetSysColor
+0x479024	RegisterClassA
+0x479036	GetClassInfoA
+0x479046	GetClassInfoExA
+0x479058	CreateWindowExA
+0x47906a	GetMenu
+0x479074	UpdateWindow
+0x479084	SetForegroundWindow
+0x47909a	MapWindowPoints
+0x4790ac	GetMessagePos
+0x4790bc	GetMessageTime
+0x4790ce	UnhookWindowsHookEx
+0x4790e4	GetTopWindow
+0x4790f4	GetForegroundWindow
+0x47910a	GetWindowTextA
+0x47911c	SetFocus
+0x479128	RemovePropA
+0x479136	GetPropA
+0x479142	SetPropA
+0x47914e	GetClassNameA
+0x47915e	GetClassLongA
+0x47916e	GetCapture
+0x47917c	WinHelpA
+0x479188	SendDlgItemMessageA
+0x47919e	RegisterWindowMessageA
+0x4791b8	IsDialogMessageA
+0x4791cc	SetWindowTextA
+0x4791de	MoveWindow
+0x4791ec	ShowWindow
+0x4791fa	TabbedTextOutA
+0x47920c	DrawTextA
+0x479218	DrawTextExA
+0x479226	GrayStringA
+0x479234	ClientToScreen
+0x479246	GetDC
+0x47924e	ReleaseDC
+0x47925a	BeginPaint
+0x479268	EndPaint
+0x479274	DestroyMenu
+0x479282	GetSysColorBrush
+0x479296	LoadCursorA
+0x4792a4	UnregisterClassA
+0x4792b6	USER32.dll
+0x4792c4	CreateCompatibleDC
+0x4792da	StretchBlt
+0x4792e8	GetDeviceCaps
+0x4792f8	CreateBitmap
+0x479308	GetClipBox
+0x479316	SetTextColor
+0x479326	SetBkColor
+0x479334	GetObjectA
+0x479342	SaveDC
+0x47934c	RestoreDC
+0x479358	SetMapMode
+0x479366	DeleteObject
+0x479376	PtVisible
+0x479382	RectVisible
+0x479390	TextOutA
+0x47939c	ExtTextOutA
+0x4793aa	Escape
+0x4793b4	SelectObject
+0x4793c4	SetViewportOrgEx
+0x4793d8	OffsetViewportOrgEx
+0x4793ee	SetViewportExtEx
+0x479402	ScaleViewportExtEx
+0x479418	SetWindowExtEx
+0x47942a	ScaleWindowExtEx
+0x47943e	DeleteDC
+0x47944a	GetStockObject
+0x47945a	GDI32.dll
+0x479466	GetFileTitleA
+0x479474	comdlg32.dll
+0x479484	ClosePrinter
+0x479494	DocumentPropertiesA
+0x4794aa	OpenPrinterA
+0x4794b8	WINSPOOL.DRV
+0x4794c8	RegCloseKey
+0x4794d6	RegQueryValueExA
+0x4794ea	RegOpenKeyExA
+0x4794fa	RegSetValueExA
+0x47950c	RegCreateKeyExA
+0x47951e	RegOpenKeyA
+0x47952c	RegDeleteKeyA
+0x47953c	RegEnumKeyA
+0x47954a	RegQueryValueA
+0x47955a	ADVAPI32.dll
+0x47956a	PathStripToRootA
+0x47957e	PathIsUNCA
+0x47958c	PathFindExtensionA
+0x4795a2	PathFindFileNameA
+0x4795b4	SHLWAPI.dll
+0x4795c2	CoSetProxyBlanket
+0x4795d6	CoCreateInstance
+0x4795ea	CoInitializeSecurity
+0x479602	CoInitialize
+0x479612	CoUninitialize
+0x479622	ole32.dll
+0x47962c	OLEAUT32.dll
+0x47a008	.?AV?$CStringT@DV?$StrTraitMFC@DV?$ChTraitsCRT@D@ATL@@@@@ATL@@
+0x47a050	.PAD
+0x47a088	.?AVCmonopolyApp@@
+0x47a0a4	.?AVCWinApp@@
+0x47a0bc	.?AVCWinThread@@
+0x47a0d8	.?AVCCmdTarget@@
+0x47a0f4	.?AVCObject@@
+0x47a110	.?AVCAboutDlg@@
+0x47a128	.?AVCDialog@@
+0x47a140	.?AVCWnd@@
+0x47a154	.?AVCGdiObject@@
+0x47a170	.?AVCBitmap@@
+0x47a188	.?AVCmonopolyDlg@@
+0x47a1f0	.PAVCMemoryException@@
+0x47a210	.PAVCSimpleException@@
+0x47a230	.PAVCException@@
+0x47a24c	.PAVCObject@@
+0x47a264	.PAX
+0x47a274	.PAVCNotSupportedException@@
+0x47a29c	.PAVCInvalidArgException@@
+0x47a2c0	.?AVCMemoryException@@
+0x47a2e0	.?AVCSimpleException@@
+0x47a300	.?AVCException@@
+0x47a31c	.?AVCNotSupportedException@@
+0x47a344	.?AVCInvalidArgException@@
+0x47a530	.?AVCOleException@@
+0x47a54c	.PAVCOleException@@
+0x47a568	.?AVCAfxStringMgr@@
+0x47a584	.?AUIAtlStringMgr@ATL@@
+0x47a5a4	.?AVCFile@@
+0x47a5b8	.?AVCFileException@@
+0x47a670	.?AVCCmdUI@@
+0x47a724	.?AVXAccessible@CWnd@@
+0x47a744	.?AVXAccessibleServer@CWnd@@
+0x47a76c	.?AVCTestCmdUI@@
+0x47a788	.?AV_AFX_HTMLHELP_STATE@@
+0x47a7ac	.?AVCNoTrackObject@@
+0x47a7cc	.PAVCUserException@@
+0x47a7f0	.?AV?$IAccessibleProxyImpl@VCAccessibleProxy@ATL@@@ATL@@
+0x47a834	.?AUIAccessible@@
+0x47a850	.?AUIDispatch@@
+0x47a868	.?AUIUnknown@@
+0x47a880	.?AUIAccessibleProxy@@
+0x47a8a0	.?AV?$CMFCComObject@VCAccessibleProxy@ATL@@@@
+0x47a8d8	.?AVCAccessibleProxy@ATL@@
+0x47a900	.?AV?$CComObjectRootEx@VCComSingleThreadModel@ATL@@@ATL@@
+0x47a944	.?AVCComObjectRootBase@ATL@@
+0x47a96c	.?AUIOleWindow@@
+0x47a988	.?AV_AFX_THREAD_STATE@@
+0x47a9a8	.?AVAFX_MODULE_THREAD_STATE@@
+0x47a9d0	.?AVAFX_MODULE_STATE@@
+0x47a9f0	.?AVCDllIsolationWrapperBase@@
+0x47aa18	.?AVCComCtlWrapper@@
+0x47aa38	.?AVCCommDlgWrapper@@
+0x47aa58	.?AV_AFX_BASE_MODULE_STATE@@
+0x47aa80	.PAVCResourceException@@
+0x47aaa4	.?AVCResourceException@@
+0x47aac8	.?AVCUserException@@
+0x47aae8	.?AVCDC@@
+0x47aafc	.?AVCPaintDC@@
+0x47ab14	.?AVCMenu@@
+0x47ab28	.?AUCThreadData@@
+0x47ab44	.PAVCArchiveException@@
+0x47ab64	.?AVCArchiveException@@
+0x47ab84	.PAVCFileException@@
+0x47aba4	.?AVCHandleMap@@
+0x47abc0	.?AVCMapPtrToPtr@@
+0x47abf8	.?AVCByteArray@@
+0x47ac14	.?AVCObArray@@
+0x47ac60	.?AVCPtrArray@@
+0x47ac8c	.?AVtype_info@@
+0x47af9e	abcdefghijklmnopqrstuvwxyz
+0x47afbe	ABCDEFGHIJKLMNOPQRSTUVWXYZ
+0x47b1a9	abcdefghijklmnopqrstuvwxyz
+0x47b1c9	ABCDEFGHIJKLMNOPQRSTUVWXYZ
+0x47b470	.?AVbad_exception@std@@
+0x47b490	.?AVexception@std@@
+0x47c090	.?AV_com_error@@
+0xeb1bae	&About Lords of the galaxy...
+0xeb1c00	Open
+0xeb1c0a	Save As
+0xeb1c1a	All Files (*.*)
+0xeb1c3a	Untitled
+0xeb1c50	an unnamed file
+0xeb1c86	&Hide
+0xeb1cb0	No error message is available.
+0xeb1cee	An unsupported operation was attempted.
+0xeb1d3e	A required resource was unavailable.
+0xeb1d88	Out of memory.
+0xeb1da6	An unknown error has occurred.
+0xeb1de4	An invalid argument was encountered.
+0xeb1e44	Invalid filename.
+0xeb1e68	Failed to open document.
+0xeb1e9a	Failed to save document.
+0xeb1ecc	Save changes to %1?
+0xeb1ef4	Failed to create empty document.
+0xeb1f36	The file is too large to open.
+0xeb1f74	Could not start print job.
+0xeb1faa	Failed to launch help.
+0xeb1fd8	Internal application error.
+0xeb2010	Command failed.
+0xeb2030	Insufficient memory to perform operation.
+0xeb2084	System registry entries have been removed and the INI file (if any) was deleted.
+0xeb2126	Not all of the system registry entries (or INI file) were removed.
+0xeb21ac	This program requires the file %s, which was not found on this system.
+0xeb223a	This program is linked to the missing export %s in the file %s. This machine may have an incompatible version of %s.
+0xeb2328	Please enter an integer.
+0xeb235a	Please enter a number.
+0xeb2388	Please enter an integer between %1 and %2.
+0xeb23de	Please enter a number between %1 and %2.
+0xeb2430	Please enter no more than %1 characters.
+0xeb2482	Please select a button.
+0xeb24b2	Please enter an integer between 0 and 255.
+0xeb2508	Please enter a positive integer.
+0xeb254a	Please enter a date and/or time.
+0xeb258c	Please enter a currency.
+0xeb25be	Please enter a GUID.
+0xeb25e8	Please enter a time.
+0xeb2612	Please enter a date.
+0xeb2644	Unexpected file format.
+0xeb2674	%1
+Cannot find this file.
+Please verify that the correct path and file name are given.
+0xeb2722	Destination disk drive is full.
+0xeb2762	Unable to read from %1, it is opened by someone else.
+0xeb27ce	Unable to write to %1, it is read-only or opened by someone else.
+0xeb2852	An unexpected error occurred while reading %1.
+0xeb28b0	An unexpected error occurred while writing %1.
+0xeb2920	%1: %2
+Continue running script?
+0xeb2960	Dispatch exception: %1
+0xeb29c4	Unable to read write-only property.
+0xeb2a0c	Unable to write read-only property.
+0xeb2a58	Unable to load mail system support.
+0xeb2aa0	Mail system DLL is invalid.
+0xeb2ad8	Send Mail failed to send message.
+0xeb2b38	No error occurred.
+0xeb2b5e	An unknown error occurred while accessing %1.
+0xeb2bba	%1 was not found.
+0xeb2bde	%1 contains an invalid path.
+0xeb2c18	%1 could not be opened because there are too many open files.
+0xeb2c94	Access to %1 was denied.
+0xeb2cc6	An invalid file handle was associated with %1.
+0xeb2d24	%1 could not be removed because it is the current directory.
+0xeb2d9e	%1 could not be created because the directory is full.
+0xeb2e0c	Seek failed on %1
+0xeb2e30	A hardware I/O error was reported while accessing %1.
+0xeb2e9c	A sharing violation occurred while accessing %1.
+0xeb2efe	A locking violation occurred while accessing %1.
+0xeb2f60	Disk full while accessing %1.
+0xeb2f9c	An attempt was made to access %1 past its end.
+0xeb2ffc	No error occurred.
+0xeb3022	An unknown error occurred while accessing %1.
+0xeb307e	An attempt was made to write to the reading %1.
+0xeb30de	An attempt was made to access %1 past its end.
+0xeb313c	An attempt was made to read from the writing %1.
+0xeb319e	%1 has a bad format.
+0xeb31c8	%1 contained an unexpected object.
+0xeb320e	%1 contains an incorrect schema.
+0xeb3260	pixels
+0xeb328e	Uncheck
+0xeb329e	Check
+0xeb32aa	Mixed
+0xeb3492	StringFileInfo
+0xeb34b6	040904e4
+0xeb34ce	Comments
+0xeb34e0	Lords of the galaxy demo
+0xeb351a	CompanyName
+0xeb3534	Vipgameszone
+0xeb3556	FileDescription
+0xeb3578	Lords of the galaxy demo
+0xeb35b2	FileVersion
+0xeb35cc	3.0.0.1
+0xeb35e2	InternalName
+0xeb35fc	lords.exe
+0xeb3616	LegalCopyright
+0xeb3634	Igor Khmelevtsov and Alina Khmelevtsov
+0xeb368a	LegalTrademarks
+0xeb36ac	VIPGAMESZONE
+0xeb36ce	OriginalFilename
+0xeb36f0	lords.exe
+0xeb370a	ProductName
+0xeb3724	Lords of the galaxy
+0xeb3752	ProductVersion
+0xeb3770	3.0.0.1
+0xeb3786	VarFileInfo
+0xeb37a6	Translation

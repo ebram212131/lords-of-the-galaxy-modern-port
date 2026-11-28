@@ -1,0 +1,19 @@
+# Lords of the Galaxy - Python Port
+# Core dependencies
+pygame>=2.5.0
+wxPython>=4.2.0
+
+# Audio
+# (pygame.mixer handles WAV playback natively)
+
+# WebSocket server (for modern multiplayer)
+websockets>=12.0
+
+# WebSocket client (for unified network client)
+websocket-client>=1.6.0
+
+# Optional: TTS fallback for systems without audio files
+pyttsx3>=2.90
+
+# Test dependencies
+pytest>=7.0.0
