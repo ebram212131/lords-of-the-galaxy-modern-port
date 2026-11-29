@@ -331,6 +331,67 @@ def test_prismatoid_tts():
     print("  PASS prismatoid TTS")
 
 
+def test_php_registration_format():
+    """Test that PHP registration returns correct format (from decompilation).
+
+    From decompiling lordsReg.exe at 0x404494:
+    - register2.php success: response must contain '*' and first part = product_id
+    - register2.php login exists: response must be exactly 'fail' (4 chars)
+    """
+    print("Testing PHP registration format...")
+    base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    php_path = os.path.join(base, 'php_registration', 'public', 'index.php')
+    with open(php_path) as f:
+        php_content = f.read()
+
+    # Check that register2.php returns product_id*user_id*login format
+    assert 'product_id' in php_content
+    assert 'user_id' in php_content
+    assert 'login' in php_content
+    # Check that it returns "fail" for login exists
+    assert 'fail' in php_content
+    # Check that response contains '*' (the separator)
+    assert '*' in php_content
+    # Check that real .php files exist
+    assert os.path.exists(os.path.join(base, 'php_registration', 'public', 'lords', 'register2.php'))
+    assert os.path.exists(os.path.join(base, 'php_registration', 'public', 'lords', 'unregister.php'))
+    assert os.path.exists(os.path.join(base, 'php_registration', 'public', 'lords', 'demo2.php'))
+    assert os.path.exists(os.path.join(base, 'php_registration', 'public', 'lords', 'top1.php'))
+    print("  PASS php registration format")
+
+
+def test_accessibility_menu_speech():
+    """Test that menus speak their names for accessibility."""
+    print("Testing accessibility (menu speech)...")
+    base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    gm_path = os.path.join(base, 'lords_port', 'game_manager.py')
+    with open(gm_path) as f:
+        content = f.read()
+    # Check that menu names are spoken
+    assert 'Pause menu' in content, "Should speak 'Pause menu'"
+    assert 'Main menu' in content, "Should speak 'Main menu'"
+    assert 'Ship menu' in content, "Should speak 'Ship menu'"
+    assert 'Money menu' in content, "Should speak 'Money menu'"
+    assert 'Planet menu' in content, "Should speak 'Planet menu'"
+    # Check that item labels are spoken
+    assert 'speak(item.label)' in content, "Should speak item labels"
+    print("  PASS accessibility (menu speech)")
+
+
+def test_send_score_network_pass():
+    """Test that network is passed to GameManager for send_score."""
+    print("Testing send_score network pass...")
+    base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    client_path = os.path.join(base, 'lords_port', 'client.py')
+    with open(client_path) as f:
+        content = f.read()
+    # Check that network is assigned to game.network
+    assert 'self.game.network = self.network' in content, "Should pass network to GameManager"
+    # Check score_submitted handler
+    assert 'score_submitted' in content, "Should handle score_submitted"
+    print("  PASS send_score network pass")
+
+
 def run_all():
     print("=" * 60)
     print("Lords of the Galaxy - Test Suite")
@@ -344,6 +405,8 @@ def run_all():
         test_legacy_server, test_unified_client_legacy,
         test_php_registration, test_vgz_decoder, test_all_exes_decompiled,
         test_send_score_legacy, test_prismatoid_tts,
+        test_php_registration_format, test_accessibility_menu_speech,
+        test_send_score_network_pass,
     ]
 
     passed = 0

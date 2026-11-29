@@ -1,7 +1,7 @@
 <?php
 /**
  * PHP built-in server router.
- * Routes all /lords/*.php requests to the appropriate handler.
+ * Routes all requests to the appropriate .php file.
  *
  * Usage: php -S 0.0.0.0:80 -t public/ public/router.php
  */
@@ -14,5 +14,5 @@ if ($uri !== '/' && file_exists($file) && is_file($file)) {
     return false; // let PHP serve the file
 }
 
-// All /lords/*.php requests go to index.php which handles them
+// If no file exists at the URI, route to index.php
 require __DIR__ . '/index.php';

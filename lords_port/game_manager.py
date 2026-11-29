@@ -56,17 +56,22 @@ class GameManager:
         self.current_menu = MenuBuilder.build_main_menu()
         self.menu_stack.clear()
         if self.audio:
+            self.audio.speak("Main menu")
             self.audio.play("menu/game.wav")
 
     def pause_game(self):
         """Pause the game."""
         self.model.state = GameState.PAUSE
         self.current_menu = MenuBuilder.build_pause_menu()
+        if self.audio:
+            self.audio.speak("Pause menu")
 
     def resume_game(self):
         """Resume from pause."""
         self.model.state = GameState.GAMEPLAY
         self.current_menu = None
+        if self.audio:
+            self.audio.speak("Game resumed")
 
     def game_over(self):
         """End the game."""
@@ -74,7 +79,8 @@ class GameManager:
         self.model.check_game_over()
         self.current_menu = MenuBuilder.build_game_over_menu()
         if self.audio:
-            self.audio.play("game/game_over.vgz")
+            self.audio.speak("Game over")
+            self.audio.play("game/game_over.wav")
 
     # ── Menu Navigation ────────────────────────────────────────────────
     def open_menu(self, menu_type: str):
@@ -87,34 +93,57 @@ class GameManager:
 
         if menu_type == "main":
             self.current_menu = MenuBuilder.build_main_menu()
+            menu_name = "Main menu"
         elif menu_type == "planet":
             self.current_menu = MenuBuilder.build_planet_menu(planet, player)
+            menu_name = f"Planet menu. {planet.planet_type} {planet.position}"
         elif menu_type == "ship":
             self.current_menu = MenuBuilder.build_ship_menu(planet, player)
+            menu_name = "Ship menu"
         elif menu_type == "money":
             self.current_menu = MenuBuilder.build_money_menu(planet, player)
+            menu_name = "Money menu"
         elif menu_type == "pause":
             self.current_menu = MenuBuilder.build_pause_menu()
+            menu_name = "Pause menu"
+        else:
+            menu_name = ""
 
         if self.current_menu and self.audio:
+            # Speak the menu name first for accessibility
+            if menu_name:
+                self.audio.speak(menu_name)
+            # Then play the first item's sound or speak its label
             item = self.current_menu.current_item()
-            if item and item.sound:
-                self.audio.play(item.sound)
+            if item:
+                if item.sound:
+                    self.audio.play(item.sound)
+                else:
+                    self.audio.speak(item.label)
 
     def close_menu(self):
         """Close the current menu."""
         if self.menu_stack:
             self.current_menu = self.menu_stack.pop()
+            if self.audio:
+                item = self.current_menu.current_item()
+                if item:
+                    self.audio.speak(item.label)
         else:
             self.current_menu = None
+            if self.audio:
+                self.audio.speak("Menu closed")
 
     def menu_up(self):
         """Navigate menu up."""
         if self.current_menu:
             self.current_menu.move_up()
             item = self.current_menu.current_item()
-            if item and item.sound and self.audio:
-                self.audio.play(item.sound)
+            if item and self.audio:
+                if item.sound:
+                    self.audio.play(item.sound)
+                else:
+                    self.audio.speak(item.label)
             elif self.audio:
                 self.audio.speak(item.label if item else "")
 
@@ -123,10 +152,11 @@ class GameManager:
         if self.current_menu:
             self.current_menu.move_down()
             item = self.current_menu.current_item()
-            if item and item.sound and self.audio:
-                self.audio.play(item.sound)
-            elif self.audio:
-                self.audio.speak(item.label if item else "")
+            if item and self.audio:
+                if item.sound:
+                    self.audio.play(item.sound)
+                else:
+                    self.audio.speak(item.label)
 
     def menu_select(self):
         """Select the current menu item."""

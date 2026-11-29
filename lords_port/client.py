@@ -401,15 +401,45 @@ class LordsClient:
         self.network.register_handler('game_state', self._on_game_state)
         self.network.register_handler('chat', self._on_chat)
         self.network.register_handler('error', self._on_error)
+        self.network.register_handler('score_submitted', self._on_score_submitted)
+        self.network.register_handler('score_list', self._on_score_list)
 
         player_name = self.config.get('player_name', 'Player')
         if self.network.connect(player_name):
             self.online_mode = True
+            # IMPORTANT: pass network to game_manager so send_score works
+            self.game.network = self.network
             self.message = f"Connected to server at {addr}"
             self.message_timer = 180
+            if self.audio:
+                self.audio.speak(f"Connected to server at {addr}")
         else:
             self.message = f"Failed to connect to {addr}"
             self.message_timer = 180
+            if self.audio:
+                self.audio.speak(f"Failed to connect to {addr}")
+
+    def _on_score_submitted(self, msg):
+        rank = msg.get('rank', 0)
+        total = msg.get('total_scores', 0)
+        score = msg.get('score', 0)
+        self.message = f"Score {score} submitted! Rank: {rank} of {total}"
+        self.message_timer = 300
+        if self.audio:
+            self.audio.speak(f"Score {score} submitted. Your rank is {rank} out of {total}")
+
+    def _on_score_list(self, msg):
+        scores = msg.get('scores', [])
+        if scores:
+            lines = ["Top scores:"]
+            for i, s in enumerate(scores[:10]):
+                lines.append(f"{i+1}. {s['name']}: {s['score']}")
+            self.message = "  ".join(lines[:3])
+        else:
+            self.message = "No scores yet"
+        self.message_timer = 300
+        if self.audio:
+            self.audio.speak(self.message)
 
     def _on_login_ok(self, msg):
         self.message = "Login successful!"
